@@ -62,17 +62,17 @@
     .btn-pink {
       cursor: pointer; border: 2px solid #d94684; color: #fff; border-radius: 13px;
       background: linear-gradient(180deg, #ff88b9 0%, #ff5c9e 100%);
-      padding: 8px 14px; font-family: inherit; font-weight: 800; font-size: 0.88rem;
+      padding: 8px 14px; font-family: inherit; font-weight: 800; font-size: 0.86rem;
       box-shadow: 0 3px 0 #c93774; display: inline-flex; align-items: center; justify-content: center; gap: 5px;
     }
     .btn-pink:active { transform: translateY(2px); }
     .btn-soft {
       cursor: pointer; border: 2px solid var(--border); background: #fff3f8; color: var(--berry);
-      border-radius: 12px; padding: 8px 10px; font-family: inherit; font-weight: 700; font-size: 0.84rem;
+      border-radius: 12px; padding: 7px 10px; font-family: inherit; font-weight: 700; font-size: 0.82rem;
       box-shadow: 0 2px 0 #f2b4cd; display: inline-flex; align-items: center; justify-content: center; gap: 5px;
     }
     .quote-banner {
-      padding: 10px 14px; margin-bottom: 14px; text-align: center; font-size: 0.88rem;
+      padding: 10px 14px; margin-bottom: 14px; text-align: center; font-size: 0.86rem;
       font-weight: 600; color: var(--berry); background: linear-gradient(90deg,#fff5fa,#ffe9f3,#fff5fa);
     }
     .main-grid { display: flex; flex-direction: column; gap: 14px; width: 100%; }
@@ -105,6 +105,17 @@
       opacity: 0; pointer-events: none; transition: all 0.25s; z-index: 5;
     }
     .avatar-toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+    /* Weight Card */
+    .weight-card { padding: 14px; margin-top: 14px; }
+    .weight-controls { display: flex; align-items: center; gap: 6px; margin: 8px 0; }
+    .weight-display {
+      flex: 1; text-align: center; font-size: 1.25rem; font-weight: 900; color: var(--pink-deep);
+      background: #fff4f9; border: 2px solid #f4b7cf; border-radius: 12px; padding: 6px;
+    }
+    .weight-meta { display: flex; justify-content: space-between; font-size: 0.78rem; color: var(--muted); font-weight: 700; margin-bottom: 5px; }
+    .weight-log { margin-top: 8px; font-size: 0.76rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 5px; }
+    .weight-chip { background: #fff5fa; border: 1px solid #f5bfd6; padding: 2px 7px; border-radius: 999px; }
+    /* Stats */
     .stats-card { padding: 14px; margin-top: 14px; }
     .section-title { margin: 0 0 10px 0; font-size: 1.02rem; font-weight: 800; color: var(--berry); }
     .stat-row { margin-bottom: 9px; }
@@ -112,11 +123,16 @@
     .stat-header { display: flex; justify-content: space-between; font-size: 0.82rem; font-weight: 700; margin-bottom: 3px; }
     .stat-track { height: 10px; background: #fff0f6; border: 2px solid #f0b5cc; border-radius: 999px; overflow: hidden; }
     .stat-fill { height: 100%; border-radius: 999px; transition: width 0.4s; }
-    .nav-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; }
-    @media (min-width: 650px) { .nav-tabs { grid-template-columns: repeat(4, 1fr); } }
+    /* Tabs */
+    .nav-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; margin-bottom: 12px; }
+    .nav-tabs .tab-btn:last-child { grid-column: span 2; }
+    @media (min-width: 680px) {
+      .nav-tabs { grid-template-columns: repeat(5, 1fr); }
+      .nav-tabs .tab-btn:last-child { grid-column: span 1; }
+    }
     .tab-btn {
       cursor: pointer; padding: 10px 6px; border-radius: 14px; border: 3px solid var(--border);
-      background: #fff5fa; color: var(--muted); font-family: inherit; font-weight: 800; font-size: 0.88rem;
+      background: #fff5fa; color: var(--muted); font-family: inherit; font-weight: 800; font-size: 0.85rem;
       box-shadow: 0 3px 0 #f2b4cd; display: flex; align-items: center; justify-content: center; gap: 4px;
     }
     .tab-btn.active {
@@ -124,6 +140,7 @@
     }
     .tab-content { display: none; }
     .tab-content.active { display: block; }
+    /* Quests */
     .daily-goal-box { padding: 13px 14px; margin-bottom: 12px; }
     .daily-goal-top { display: flex; justify-content: space-between; font-weight: 800; font-size: 0.86rem; margin-bottom: 6px; gap: 6px; flex-wrap: wrap; }
     .filter-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
@@ -145,9 +162,9 @@
     }
     .quest-item.completed .quest-check { background: #ff5c9e; border-color: #d63d7d; }
     .quest-info { flex: 1; min-width: 0; }
-    .quest-title { font-weight: 800; font-size: 0.9rem; margin-bottom: 3px; word-break: break-word; }
+    .quest-title { font-weight: 800; font-size: 0.88rem; margin-bottom: 3px; word-break: break-word; line-height: 1.35; }
     .quest-item.completed .quest-title { text-decoration: line-through; color: var(--muted); }
-    .quest-meta { display: flex; flex-wrap: wrap; gap: 4px; font-size: 0.73rem; font-weight: 700; }
+    .quest-meta { display: flex; flex-wrap: wrap; gap: 4px; font-size: 0.72rem; font-weight: 700; }
     .cat-tag { padding: 2px 7px; border-radius: 999px; color: #fff; }
     .reward-tag { padding: 2px 7px; border-radius: 999px; background: #fff2f8; color: var(--pink-deep); border: 1px solid #f6c2d7; }
     .quest-actions { display: flex; flex-direction: column; gap: 4px; }
@@ -171,6 +188,22 @@
     .shop-icon { font-size: 1.7rem; height: 40px; display: flex; align-items: center; justify-content: center; background: #fff7fb; border-radius: 10px; border: 1px dashed #f4b7cf; }
     .shop-name { font-weight: 800; font-size: 0.85rem; color: var(--berry); }
     .shop-desc { font-size: 0.72rem; color: var(--muted); line-height: 1.25; }
+    /* Playbook Guide */
+    .guide-box { background: #fff8fb; border: 2px solid #f6c2d7; border-radius: 14px; padding: 12px; margin-bottom: 10px; }
+    .guide-box h4 { margin: 0 0 8px 0; color: var(--pink-deep); font-size: 0.96rem; display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+    .guide-rule { background: #ffeef6; border-right: 4px solid var(--pink-bubble); padding: 8px 10px; border-radius: 8px; font-size: 0.82rem; margin-bottom: 10px; font-weight: 600; line-height: 1.45; }
+    .guide-step {
+      display: flex; align-items: flex-start; gap: 8px; padding: 7px 6px; border-bottom: 1px dashed #f5cade;
+      font-size: 0.82rem; line-height: 1.42; cursor: pointer;
+    }
+    .guide-step:last-child { border-bottom: none; }
+    .guide-step.done { opacity: 0.55; text-decoration: line-through; }
+    .g-chk {
+      width: 20px; height: 20px; min-width: 20px; border-radius: 6px; border: 2px solid #eb77a8;
+      background: #fff; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #fff; margin-top: 2px;
+    }
+    .guide-step.done .g-chk { background: #ff5c9e; border-color: #d63d7d; }
+    /* Calendar */
     .calendar-card { padding: 14px; }
     .cal-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
     .cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; text-align: center; }
@@ -205,7 +238,7 @@
       <div class="brand-icon">💖</div>
       <div>
         <h1>Glow-Up RPG ✨</h1>
-        <div class="brand-sub">המשחק האישי שלך לזוהר ואהבה עצמית</div>
+        <div class="brand-sub">ספר ההפעלה האישי שלך • 1.52 מ׳</div>
       </div>
     </div>
     <div class="header-badges">
@@ -237,6 +270,24 @@
         </div>
       </section>
 
+      <!-- Weight Tracker Card -->
+      <section class="pixel-card weight-card">
+        <h2 class="section-title">⚖️ מעקב משקל ויעד שריר</h2>
+        <div class="weight-meta">
+          <span>התחלה: 48.0 ק״ג</span>
+          <span style="color:var(--pink-deep)">🎯 יעד: 50–55 ק״ג</span>
+        </div>
+        <div class="track" style="margin-bottom:8px;"><div class="fill" id="weightBar" style="width:0%"></div></div>
+        <div class="weight-controls">
+          <button class="icon-btn" onclick="nudgeWeight(-0.1)">-0.1</button>
+          <div class="weight-display"><span id="weightVal">48.0</span> <small style="font-size:0.75rem">ק״ג</small></div>
+          <button class="icon-btn" onclick="nudgeWeight(0.1)">+0.1</button>
+          <button class="btn-pink" style="padding:7px 11px;font-size:0.8rem" onclick="openWeightModal()">עדכון</button>
+        </div>
+        <div id="weightStatusMsg" style="font-size:0.78rem;color:var(--berry);font-weight:700;text-align:center"></div>
+        <div class="weight-log" id="weightLog"></div>
+      </section>
+
       <section class="pixel-card stats-card">
         <h2 class="section-title">📊 מדדי הדמות (Stats)</h2>
         <div id="statsContainer"></div>
@@ -245,8 +296,9 @@
 
     <div>
       <div class="nav-tabs">
-        <button class="tab-btn active" data-tab="quests" onclick="switchTab('quests')">📝 משימות היום</button>
-        <button class="tab-btn" data-tab="wardrobe" onclick="switchTab('wardrobe')">👗 ארון בגדים</button>
+        <button class="tab-btn active" data-tab="quests" onclick="switchTab('quests')">📝 משימות</button>
+        <button class="tab-btn" data-tab="guide" onclick="switchTab('guide')">📖 המדריך שלי</button>
+        <button class="tab-btn" data-tab="wardrobe" onclick="switchTab('wardrobe')">👗 ארון</button>
         <button class="tab-btn" data-tab="shop" onclick="switchTab('shop')">🛍️ חנות</button>
         <button class="tab-btn" data-tab="calendar" onclick="switchTab('calendar')">📅 לוח שנה</button>
       </div>
@@ -262,7 +314,7 @@
 
         <div class="pixel-card" style="padding:14px;">
           <div class="quests-header">
-            <h2 class="section-title" style="margin:0">✨ רשימת משימות</h2>
+            <h2 class="section-title" style="margin:0">✨ רשימת משימות מותאמת</h2>
             <button class="btn-pink" onclick="openTaskModal()">+ משימה חדשה</button>
           </div>
           <div class="filter-pills" id="categoryFilters"></div>
@@ -271,12 +323,24 @@
 
         <div class="pixel-card journal-card">
           <h3 class="section-title" style="margin-bottom:4px">🌙 הצלחה קטנה של היום</h3>
-          <div style="font-size:0.8rem;color:var(--muted)">משפט אחד בערב על משהו טוב שעשית היום:</div>
+          <div style="font-size:0.8rem;color:var(--muted)">משפט אחד בערב (לפני שהטלפון יוצא מהמיטה):</div>
           <div class="journal-row">
-            <input type="text" id="dailyWinInput" class="pixel-input" placeholder="לדוגמה: שתיתי 2 ליטר מים 🌸" />
+            <input type="text" id="dailyWinInput" class="pixel-input" placeholder="לדוגמה: הגעתי ל-90 גרם חלבון והלכתי 8,000 צעדים 🌸" />
             <button class="btn-pink" onclick="saveDailyWin()">שמרי</button>
           </div>
           <div id="dailyWinSavedMsg" style="font-size:0.78rem;color:var(--pink-deep);margin-top:5px;font-weight:700"></div>
+        </div>
+      </div>
+
+      <!-- TAB: PERSONAL PLAYBOOK / GUIDE -->
+      <div id="tab-guide" class="tab-content">
+        <div class="pixel-card" style="padding:14px;">
+          <div class="quests-header">
+            <h2 class="section-title" style="margin:0">📖 ספר ההפעלה האישי שלך</h2>
+            <button class="btn-soft" onclick="resetGuideChecks()">🔄 איפוס סימונים</button>
+          </div>
+          <div class="filter-pills" id="guideTabs"></div>
+          <div id="guideContent"></div>
         </div>
       </div>
 
@@ -315,6 +379,24 @@
           <div class="day-detail-box" id="calDayDetail">לחצי על יום בלוח השנה לצפייה 💖</div>
         </div>
       </div>
+    </div>
+  </div>
+</div>
+
+<!-- Weight Modal -->
+<div class="modal-backdrop" id="weightModal">
+  <div class="pixel-card modal-box">
+    <div class="modal-header">
+      <h3>⚖️ עדכון משקל</h3>
+      <button class="mini-btn" onclick="closeModal('weightModal')">✕</button>
+    </div>
+    <div class="form-group">
+      <label>משקל נוכחי בק״ג (יעד: 50–55 ק״ג)</label>
+      <input type="number" step="0.1" min="35" max="90" id="weightInput" class="pixel-input" />
+    </div>
+    <div style="display:flex;gap:8px;margin-top:8px;">
+      <button class="btn-pink" style="flex:1" onclick="saveWeightInput()">שמרי שקילה 💖</button>
+      <button class="btn-soft" onclick="closeModal('weightModal')">ביטול</button>
     </div>
   </div>
 </div>
@@ -371,67 +453,156 @@
 <script>
 const STORAGE_KEY = 'glowUpRpgState_v1';
 const CATEGORIES = {
-  vitality: { name: 'גוף ובריאות', icon: '💧', color: '#ff6f91' },
-  glow:     { name: 'טיפוח ויופי', icon: '✨', color: '#ff85b3' },
-  mind:     { name: 'מיינדסט ונפש', icon: '🧘‍♀️', color: '#b47aea' },
-  skill:    { name: 'אינטלקט וצמיחה', icon: '📚', color: '#5c9dff' },
-  order:    { name: 'סדר וכסף', icon: '🧺', color: '#45b7a0' },
-  charisma: { name: 'חברה וכריזמה', icon: '💬', color: '#f79d5c' }
+  vitality: { name: 'גוף, כוח ו-IBS', icon: '💪', color: '#ff6f91' },
+  glow:     { name: 'סקין קאר ותלתלים', icon: '✨', color: '#ff85b3' },
+  mind:     { name: 'שינה ומיינדסט', icon: '🧘‍♀️', color: '#b47aea' },
+  skill:    { name: 'הרמלין & DataAnnotation', icon: '💻', color: '#5c9dff' },
+  order:    { name: 'ארגון, צידה וכסף', icon: '🧺', color: '#45b7a0' },
+  charisma: { name: 'אסתטיקה וכריזמה', icon: '💬', color: '#f79d5c' }
 };
 const LEVEL_TITLES = ['מתחילה זוהרת','פרח בהתהוות','כוכבת עולה','מאסטרית הרגלים','מוזת הגלואפ','נסיכת הסטייל','אלת הזוהר הוורודה'];
 const QUOTES = [
-  'מים, שינה, קרם הגנה ונשימה עמוקה — הקסם מתחיל בדברים הפשוטים ✨',
-  'עקביות עדינה מנצחת שלמות ליום אחד. כל וי קטן נחשב 💖',
-  'דברי אל עצמך היום כמו שהיית מדברת אל החברה הכי טובה שלך 🌸',
-  'התלתלים שלך, החיוך שלך, הקצב שלך — את ה-Main Character של החיים שלך 👑',
-  'סדר בחדר עושה סדר בלב. 5 דקות בערב משנות את כל הבוקר 🕯️',
-  'להתלבש ולהשקיע בעצמך גם ביום רגיל זו הצהרה של אהבה עצמית 💕'
+  'בגובה 1.52 מ׳ כל שינוי קטן בעקביות נראה עלייך מיד — במסת שריר, בעור ובאנרגיה ✨',
+  'חוק ההמרה ל-IBS: אם הבטן מציקה, ממירים לפילאטיס/הליכה עדינה — הרצף נשמר בלי ליפול להכול או כלום 💖',
+  'שיער קודם → שטיפת ידיים → סקין קאר → ורק אז דיפיוזר! 🌸',
+  '85–100 גרם חלבון + עודף קלורי עדין ונקי = בדרך ל-50–55 ק״ג חזקים ובריאים 💪',
+  'התלתלים שלך, החיוך שלך, הקצב שלך — את ה-Main Character של החיים שלך 👑'
 ];
+
 const DEFAULT_TASKS = [
-  { id:'t1', title:'כוס מים כשקמים + יעד 2 ליטר מים', category:'vitality', xp:20, coins:15, completed:false },
-  { id:'t2', title:'תנועה קבועה: 8,000 צעדים / אימון מהנה', category:'vitality', xp:30, coins:20, completed:false },
-  { id:'t3', title:'שינה איכותית של 7–8 שעות', category:'vitality', xp:25, coins:15, completed:false },
-  { id:'t4', title:'ארוחה מסודרת עם חלבון וירקות', category:'vitality', xp:20, coins:12, completed:false },
-  { id:'t5', title:'תזכורת יציבה: ליישר גב ולהוריד כתפיים', category:'vitality', xp:10, coins:8, completed:false },
-  { id:'t6', title:'שגרת פנים: ניקוי עדין, לחות וקרם הגנה (SPF)', category:'glow', xp:25, coins:18, completed:false },
-  { id:'t7', title:'טיפוח תלתלים: לחות / ציפית סאטן נגד קרזול', category:'glow', xp:20, coins:15, completed:false },
-  { id:'t8', title:'פרטים קטנים: גבות/ציפורניים, ליפ-גלוס ובושם', category:'glow', xp:15, coins:12, completed:false },
-  { id:'t9', title:'להתלבש בשביל ההרגשה בבגד נקי ומחמיא', category:'glow', xp:20, coins:15, completed:false },
-  { id:'t10', title:'15 דקות ראשונות בבוקר בלי רשתות חברתיות', category:'mind', xp:25, coins:18, completed:false },
-  { id:'t11', title:'ניקוי ראש בכתב: 3 דברים טובים מהיום', category:'mind', xp:20, coins:15, completed:false },
-  { id:'t12', title:'גבולות בריאים ודיבור פנימי חומל ואוהב', category:'mind', xp:20, coins:15, completed:false },
-  { id:'t13', title:'10 דקות למידה: ספר, פודקאסט או מיומנות חדשה', category:'skill', xp:25, coins:18, completed:false },
-  { id:'t14', title:'חוק המשימה האחת: לסיים משימה חשובה שדחית', category:'skill', xp:30, coins:22, completed:false },
-  { id:'t15', title:'תכנון קצר לשבוע ושיבוץ זמן לעצמך', category:'skill', xp:20, coins:15, completed:false },
-  { id:'t16', title:'כלל 5 הדקות בערב: לסדר שולחן וחדר', category:'order', xp:20, coins:15, completed:false },
-  { id:'t17', title:'איפוס שבועי: מצעים, כביסה או סדר בתיק', category:'order', xp:25, coins:18, completed:false },
-  { id:'t18', title:'שליטה בכסף ובטלפון: מעקב הוצאות / סדר דיגיטלי', category:'order', xp:20, coins:15, completed:false },
-  { id:'t19', title:'ליזום קשר ולשלוח הודעה אוהבת לחברה או משפחה', category:'charisma', xp:20, coins:15, completed:false },
-  { id:'t20', title:'נוכחות מלאה בשיחה, קשר עין והקשבה אמיתית', category:'charisma', xp:20, coins:15, completed:false },
-  { id:'t21', title:'יציאה קטנה מאזור הנוחות השבוע', category:'charisma', xp:30, coins:25, completed:false }
+  // Vitality & Muscle & IBS
+  { id:'t1', title:'2 כוסות מים לפני הקפה (בטמפ׳ חדר / קמומיל/ג׳ינג׳ר אם רגיש)', category:'vitality', xp:15, coins:12, completed:false },
+  { id:'t2', title:'אימון כוח + העמסה הדרגתית (או 15 דק׳ פילאטיס/הליכה לפי חוק ההמרה ל-IBS)', category:'vitality', xp:35, coins:25, completed:false },
+  { id:'t3', title:'8,000 צעדים (Hot Girl Walk עם פודקאסט/מוזיקה)', category:'vitality', xp:25, coins:18, completed:false },
+  { id:'t4', title:'10 דק׳ מתיחות יומיות בדרך לשפגאט (יונה, פרפר, אגן וירך אחורית)', category:'vitality', xp:20, coins:15, completed:false },
+  { id:'t5', title:'יעד 85–100 גרם חלבון + עודף קלורי נקי (בלי מיונז, מינימום חלב, שמן זית/טחינה/אבוקדו)', category:'vitality', xp:30, coins:20, completed:false },
+  // Glow: Skincare, Showers, Curls
+  { id:'t6', title:'סקין קאר בוקר: COSRX Snail → Anua Toner → Solo Niacinamide → Isntree Gel → SkinCeuticals SPF 50', category:'glow', xp:25, coins:18, completed:false },
+  { id:'t7', title:'סקין קאר ערב: COSRX Snail → Anua Toner → Solo Niacinamide → Dr. Althea 345 Cream', category:'glow', xp:25, coins:18, completed:false },
+  { id:'t8', title:'מקלחת גוף + קרם גוף כל יום על עור מעט לח (מונע רגלי תות ושערות חודרניות)', category:'glow', xp:20, coins:15, completed:false },
+  { id:'t9', title:'תלתלים: אננס סאטן בלילה / רענון 3 דק׳ בבוקר (או חפיפה + דיפיוזר + פנטן)', category:'glow', xp:20, coins:15, completed:false },
+  // Mind & Sleep & Hygiene
+  { id:'t10', title:'מינימום 7.5 שעות שינה — הטלפון יוצא מהמיטה 30–45 דק׳ לפני השינה', category:'mind', xp:25, coins:18, completed:false },
+  { id:'t11', title:'היגיינת פנים: לא להישען עם הידיים על הלחיים/סנטר מול המחשב + חיטוי מסך האייפון', category:'mind', xp:15, coins:12, completed:false },
+  { id:'t12', title:'חוט דנטלי + צחצוח יסודי בערב + שורה ביומן ההצלחה היומית', category:'mind', xp:15, coins:12, completed:false },
+  // Skill: College, Work, Progressive Overload log
+  { id:'t13', title:'פוקוס לימודים/עבודה: משימה מרכזית באורט הרמלין (תקשוב וסייבר) או DataAnnotation', category:'skill', xp:30, coins:22, completed:false },
+  { id:'t14', title:'תיעוד משקלים וחזרות באימון (היפ-טראסט, דדליפט רומני, סטפ-אפ, גב)', category:'skill', xp:20, coins:15, completed:false },
+  // Order: Prep & Money
+  { id:'t15', title:'צידה לדרך: להכין קופסה/נשנוש חלבון בתיק למכללה או למשמרת (Ninja Grill / ביצים / אורז)', category:'order', xp:25, coins:18, completed:false },
+  { id:'t16', title:'כלל 5 הדקות בערב + תכנון יום מחר לפני שהטלפון יוצא מהמיטה', category:'order', xp:20, coins:15, completed:false },
+  { id:'t17', title:'החלפת ציפית סאטן השבועית / סידור תיק וציוד (הכל מוכן למחר)', category:'order', xp:20, coins:15, completed:false },
+  // Charisma & Aesthetics
+  { id:'t18', title:'פרטים קטנים: גבות/ציפורניים משויפות, באלם שפתיים בתיק, תכשיטים עדינים וסט מחמיא', category:'charisma', xp:15, coins:12, completed:false },
+  { id:'t19', title:'קשר אישי: הודעה אוהבת לחברה/משפחה או נוכחות וקשר עין בשיחה', category:'charisma', xp:20, coins:15, completed:false }
 ];
+
+const GUIDE_DATA = {
+  skincare: {
+    label: '🧴 סקין קאר',
+    rule: 'כלל ברזל: שיער קודם → שטיפת ידיים בסבון → סקין קאר → ורק בסוף מפעילים דיפיוזר! (חומרי שיער סותמים נקבוביות, וחום הדיפיוזר מייבש פנים חשופות).',
+    sections: [
+      { title: '☀️ שגרת בוקר (קלילה ומגנה מכתמים)', steps: [
+        'ניקוי: COSRX Snail Cleanser — שטיפה עדינה להסרת שאריות קרמי שיער.',
+        'טונר: Anua Heartleaf 77% Soothing Toner — לטפוח בעדינות על עור מעט לח.',
+        'סרום: Solo Active Niacinamide Serum — 2–3 טיפות לכל הפנים (מאזן שומן ומבהיר כתמים).',
+        'לחות: Isntree Hyaluronic Acid Aqua Gel Cream — ג׳ל קליל שנספג מהר.',
+        'קרם הגנה (הכי קריטי!): SkinCeuticals Matte SPF 50 — מונע מהשמש להכהות כתמי פוסט-אקנה.'
+      ]},
+      { title: '🌙 שגרת ערב (שיקום והבהרת כתמים)', steps: [
+        'ניקוי יסודי: COSRX Snail Cleanser להסרת SPF ולכלוך מהיום.',
+        'טונר: Anua Heartleaf 77% Soothing Toner.',
+        'סרום: Solo Active Niacinamide Serum (2–3 טיפות).',
+        'קרם שיקום (רק בערב!): Dr. Althea 345 Relief Cream (במקום Isntree — עם ניאצינאמיד, סנטלה, עץ התה וסרמידים).',
+        '❄️ טיפ חורף/יובש קיצוני: שכבה דקה של Isntree Aqua Gel ומעליו שכבה של Dr. Althea 345.'
+      ]}
+    ]
+  },
+  curls: {
+    label: '🌀 תלתלים ודיפיוזר',
+    rule: 'המוצרים שלך: מברשת ורודה | SACARA Heat Protect | SACARA Anti-Frizz (חום) | Umberto Giannini Crème de Curl (ורוד) | SACARA Curl Glaze (אפור) | Umberto Giannini Curl Foam (מוס ורוד) | SACARA Curl Gel (צנצנת אפורה) | שמן Pantene | פן Super Turbo BC7900.',
+    sections: [
+      { title: '💧 שלבים 1–3: הכנה, לחות והחזקה (על שיער ספוג מים!)', steps: [
+        'לא לייבש במגבת! אם מתייבש — להתיז מים.',
+        'הגנה מחום: SACARA Heat Protect — 4–6 השפרצות קלילות ופיזור בידיים.',
+        'אנטי-פריז: SACARA Anti-Frizz Smoothing Spray (חום) — השפרצה קלה מסביב.',
+        'קרם תלתלים: Umberto Giannini Crème de Curl (כמטבע 10 ₪ לכל צד) בשיטת "ידיים מתפללות".',
+        'מברשת ורודה: חלוקה לקבוצות, סירוק מבפנים החוצה במתח קל, ניעור ו-Scrunch למעלה.',
+        'גלייז אפור: SACARA Curl Glaze (1–2 לחיצות) ב"ידיים מתפללות" וכיווץ.',
+        'מוס ורוד: Umberto Giannini Curl Foam (2–3 לחיצות) לנפח אוורירי בשורשים.',
+        'ג׳ל אפור (נועל הכול): SACARA Curl Gel — חצי כפית עד כפית שטוחה + 2–3 טיפות מים בידיים, החלקה וכיווץ.',
+        'ספיגת מים: כיווץ עדין עם חולצת כותנה/מיקרופייבר בלי לשפשף → שטיפת ידיים + COSRX + סקין קאר!'
+      ]},
+      { title: '💨 שלבים 4–5: דיפיוזר BC7900 & שבירת ה-Cast', steps: [
+        'הגדרות קבועות: מהירות נמוכה + חום נמוך או בינוני (רוח חזקה עושה פריז).',
+        'א׳ Hover Diffusing (5–10 דק׳): מרחפים כמה ס״מ מהראש בלי לגעת עד שהג׳ל מתקשה בחוץ.',
+        'ב׳ Pixie Diffusing: מכבים פן -> מניחים קבוצה בקערה -> מדליקים 30–60 שנ׳ -> מכבים -> עוברים הלאה.',
+        'ג׳ אוויר קר: ב-90–100% יבש עוברים חצי דקה על אוויר קר לקיבוע ברק.',
+        'שבירת Cast: מחכים 10–15 דק׳ לייבוש מלא! שמים 2–3 טיפות שמן Pantene בידיים ומכווצים למעלה עד שמתרכך.'
+      ]}
+    ]
+  },
+  showers: {
+    label: '🚿 מקלחות & רענון',
+    rule: 'תזמון שבועי: מקלחת גוף + קרם גוף כל יום! חפיפת תלתלים פעמיים בשבוע (חמישי בערב + מוצ״ש/ראשון או רביעי). מסכה פעם בשבוע, שמפו סגול פעם בשבוע–שבועיים.',
+    sections: [
+      { title: '👑 מקלחת הכל (Everything Shower — יום חמישי)', steps: [
+        'שמפו בקרקפת בלבד: 2 חפיפות בעיסוי קצות אצבעות (אם יום שמפו סגול — בשנייה ל-2–3 דק׳).',
+        'מסכה/מרכך בקצוות בלבד (5–10 דק׳): מסרקים בעדינות רק כשהשיער רטוב ומלא חומר.',
+        'אוספים בקליפס גבוה כדי שהמסכה לא תיגע בגב ולא תסתום נקבוביות.',
+        'סבון גוף + פילינג גוף (Scrub) לפני הגילוח — ושטיפה טובה.',
+        'גילוח: ג׳ל/קצף בנדיבות + סכין נקייה וחדה -> שטיפה.',
+        'מורידים קליפס ושוטפים את המסכה בהטיית ראש הצידה/קדימה (לא על הגב והפנים!).',
+        'ביציאה: טפיחות מגבת -> קרם גוף מרגיע על עור לח -> עיצוב תלתלים -> שטיפת ידיים + סקין קאר -> דיפיוזר.'
+      ]},
+      { title: '🚿 מקלחת רגילה + 🌙 לילה + ☀️ רענון בוקר (3 דק׳)', steps: [
+        'מקלחת רגילה: אננס גבוה + כובע רחצה -> גוף -> קרם גוף על עור לח -> סקין קאר.',
+        'לילה: אננס רפוי על הקודקוד עם גומיית סאטן + שינה על ציפית/כובע סאטן.',
+        'בוקר: לשחרר אננס ולתת 10 דק׳ לפני שנוגעים. בלי מברשת ובלי קרם כבד!',
+        'רענון א׳ (רק שוונצים): 1–2 לחיצות SACARA Anti-Frizz בידיים והחלקה + טיפת שמן Pantene.',
+        'רענון ב׳ (תלתלים שנמעכו): להרטיב ידיים/להתיז מעט מים -> לחיצה 1 Umberto Giannini Curl Foam -> כיווץ עדין -> לא לגעת עד שמתייבש -> שטיפת ידיים בסבון!'
+      ]}
+    ]
+  },
+  body: {
+    label: '🏋️‍♀️ גוף, IBS & תזונה',
+    rule: 'נתוני בסיס: 1.52 מ׳ | התחלה: 48 ק״ג | יעד: 50–55 ק״ג | מותאם ללו״ז אורט הרמלין (תקשוב וסייבר), עבודה, DataAnnotation ומעי רגיז (IBS).',
+    sections: [
+      { title: '💪 כוח, צעדים וגמישות (בדרך לשפגאט)', steps: [
+        'העמסה הדרגתית: לרשום משקלים וחזרות ולהעלות בהדרגה בהיפ-טראסט, דדליפט רומני, סטפ-אפ וגב.',
+        'חוק ההמרה (IBS): אם הבטן מציקה — לא מוותרים! ממירים ל-15 דק׳ פילאטיס/מתיחות או הליכה רגועה.',
+        '8,000 צעדים ביום: Hot Girl Walk עם מוזיקה או פודקאסט.',
+        '10 דק׳ מתיחות יומיות: יונה, פרפר ומתיחת אגן/ירך אחורית לשפגאט.'
+      ]},
+      { title: '🥗 תזונה ל-IBS + בניית שריר + שינה', steps: [
+        '85–100 גרם חלבון + עודף קלורי עדין ונקי לעלייה ל-50–55 ק״ג.',
+        'חוק קולינרי: בלי מיונז ומינימום מוצרי חלב. בסיס קל לעיכול: עוף/דג/בשר על Ninja Max Pro Grill, ביצים, אורז, תפו״א, שמן זית, טחינה, אבוקדו.',
+        'צידה לדרך: לא יוצאים לאורט הרמלין או למשמרת בלי קופסה או נשנוש חלבון בתיק!',
+        'שתייה: 2 כוסות מים לפני קפה. ברגישות בבטן — טמפ׳ חדר / קמומיל / ג׳ינג׳ר (בלי מוגז וקרח).',
+        'שינה והיגיינה: 7.5+ שעות, טלפון מחוץ למיטה 30–45 דק׳ לפני שינה, ציפית סאטן שבועית, חיטוי מסך, בלי ידיים על הפנים.'
+      ]}
+    ]
+  }
+};
+
 const ITEMS = [
-  // Outfits (Contemporary trendy style!)
   { id:'outfit_striped', slot:'outfit', name:'אוף-שולדר פסים ובאגי ג׳ינס', desc:'לוק יומיומי נינוח וטרנדי', icon:'👚', price:0, reqLevel:1 },
   { id:'outfit_chocolate', slot:'outfit', name:'סוודר שוקולד, פלייר ותיק צד', desc:'בול כמו בתמונה — Y2K שיק חם', icon:'🤎', price:45, reqLevel:1 },
   { id:'outfit_pilates', slot:'outfit', name:'סט פילאטיס ורוד בייבי', desc:'טופ מעטפת וטייץ פלייר אסתטי', icon:'🩰', price:75, reqLevel:1 },
   { id:'outfit_coquette', slot:'outfit', name:'קרדיגן קוקט וחצאית פליסה', desc:'סטייל פינטרסט עם גרביים ולואפרס', icon:'🎀', price:105, reqLevel:2 },
   { id:'outfit_clean', slot:'outfit', name:'בלייזר אוברסייז ומכנס מחויט', desc:'לוק Clean Girl עם תיק טוט', icon:'🤍', price:145, reqLevel:3 },
   { id:'outfit_princess', slot:'outfit', name:'שמלת סאטן ורודה חגיגית', desc:'מיני סאטן מנצנצת לרמות גבוהות', icon:'👗', price:200, reqLevel:4 },
-  // Headwear
   { id:'head_none', slot:'head', name:'ללא אביזר ראש', desc:'תלתלים מלאים וטבעיים', icon:'🌀', price:0, reqLevel:1 },
   { id:'head_clips', slot:'head', name:'סיכות כוכבים מתוקות', desc:'סיכות זהב/ורוד בצדדים', icon:'🌟', price:35, reqLevel:1 },
   { id:'head_bow', slot:'head', name:'סרט סאטן קוקט', desc:'פפיון ורוד טרנדי בשיער', icon:'🎀', price:60, reqLevel:2 },
   { id:'head_headphones', slot:'head', name:'אוזניות Max ורודות', desc:'סטייל אסתטי להליכות ופודקאסט', icon:'🎧', price:100, reqLevel:2 },
   { id:'head_tiara', slot:'head', name:'כתר נסיכה מנצנץ', desc:'כתר עדין לאלת הגלואפ', icon:'👑', price:175, reqLevel:4 },
-  // Pets (Dogs + Cute Friends!)
   { id:'pet_none', slot:'pet', name:'ללא חיית מחמד', desc:'שטח פנוי בחדר', icon:'⬜', price:0, reqLevel:1 },
   { id:'pet_poodle', slot:'pet', name:'פודל מתולתל קרמל', desc:'גור טוי פודל צמרירי וחמוד', icon:'🐩', price:80, reqLevel:1 },
   { id:'pet_corgi', slot:'pet', name:'כלבלב קורגי שמח', desc:'קורגי זהוב עם אוזניים זקופות', icon:'🐶', price:105, reqLevel:2 },
   { id:'pet_maltese', slot:'pet', name:'גור מלטז עם פפיון', desc:'כלבלב לבן רך עם סרט ורוד', icon:'🦴', price:130, reqLevel:2 },
   { id:'pet_bunny', slot:'pet', name:'ארנבון לבן מתוק', desc:'מקפץ בעדינות לצידך', icon:'🐰', price:90, reqLevel:2 },
   { id:'pet_kitty', slot:'pet', name:'חתלתול ורוד-שמנת', desc:'גור קטן עם קולר ורוד', icon:'🐱', price:115, reqLevel:3 },
-  // Aura & Rooms
   { id:'aura_none', slot:'aura', name:'ללא הילה', desc:'מראה נקי', icon:'🫧', price:0, reqLevel:1 },
   { id:'aura_pink', slot:'aura', name:'הילת נצנוצים ורודה', desc:'אור פיקסל זוהר סביבך', icon:'✨', price:110, reqLevel:2 },
   { id:'aura_hearts', slot:'aura', name:'הילת לבבות וכוכבים', desc:'אנרגיה זוהרת של אהבה עצמית', icon:'💖', price:190, reqLevel:4 },
@@ -448,13 +619,16 @@ function todayStr() {
 }
 function defaultState() {
   return {
+    version: 2,
     level:1, xp:0, coins:40,
+    weight: 48.0,
+    weightHistory: [{ date: todayStr(), w: 48.0 }],
     stats:{ vitality:10, glow:10, mind:10, skill:10, order:10, charisma:10 },
     streak:0, bestStreak:0, lastActiveDate:todayStr(),
     tasks:JSON.parse(JSON.stringify(DEFAULT_TASKS)),
     unlockedItems:['outfit_striped','head_none','pet_none','aura_none','room_basic'],
     equipped:{ outfit:'outfit_striped', head:'head_none', pet:'pet_none', aura:'aura_none', room:'room_basic' },
-    history:{}, soundEnabled:true
+    history:{}, guideChecks:{}, soundEnabled:true
   };
 }
 let state = (() => {
@@ -462,15 +636,31 @@ let state = (() => {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) return defaultState();
     const p = JSON.parse(raw), d = defaultState();
-    return { ...d, ...p, stats:{...d.stats,...(p.stats||{})}, equipped:{...d.equipped,...(p.equipped||{})},
-      history:p.history||{}, tasks:Array.isArray(p.tasks)&&p.tasks.length?p.tasks:d.tasks,
-      unlockedItems:Array.isArray(p.unlockedItems)?Array.from(new Set([...d.unlockedItems,...p.unlockedItems])):d.unlockedItems };
+    let mergedTasks = Array.isArray(p.tasks) && p.tasks.length ? p.tasks : d.tasks;
+    // Upgrade v1 generic tasks to her personalized v2 tasks while keeping custom tasks & progress
+    if (!p.version || p.version < 2) {
+      const customTasks = mergedTasks.filter(t => !String(t.id).startsWith('t'));
+      const doneIds = new Set(mergedTasks.filter(t => t.completed).map(t => t.id));
+      mergedTasks = [
+        ...DEFAULT_TASKS.map(t => ({ ...t, completed: doneIds.has(t.id) })),
+        ...customTasks
+      ];
+    }
+    return {
+      ...d, ...p, version: 2,
+      weight: typeof p.weight === 'number' ? p.weight : 48.0,
+      weightHistory: Array.isArray(p.weightHistory) ? p.weightHistory : d.weightHistory,
+      stats:{...d.stats,...(p.stats||{})},
+      equipped:{...d.equipped,...(p.equipped||{})},
+      history:p.history||{}, guideChecks:p.guideChecks||{},
+      tasks: mergedTasks,
+      unlockedItems:Array.isArray(p.unlockedItems)?Array.from(new Set([...d.unlockedItems,...p.unlockedItems])):d.unlockedItems
+    };
   } catch { return defaultState(); }
 })();
-// Safety fallback if user had an old item id
 if (!ITEMS.some(i=>i.id===state.equipped.outfit)) state.equipped.outfit = 'outfit_striped';
 
-let catFilter='all', wardFilter='all', shopFilter='all', calDate=new Date(), selCalDate=todayStr();
+let catFilter='all', wardFilter='all', shopFilter='all', guideTab='skincare', calDate=new Date(), selCalDate=todayStr();
 function saveState() { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }
 function checkNewDay() {
   const t = todayStr();
@@ -517,7 +707,7 @@ function launchConfetti() {
 }
 
 // ==================================================
-// UPGRADED 88x108 PIXEL ART AVATAR (CURLIER + CHIC!)
+// PIXEL ART AVATAR (88x108, EXTRA CURLY + DOGS + CHIC!)
 // ==================================================
 const avCanvas = document.getElementById('avatarCanvas'), avCtx = avCanvas.getContext('2d');
 let tick=0, particles=[], toastTimer=null;
@@ -556,20 +746,14 @@ function drawRoom(id) {
     px(16,93,'#ff8fc0',56,11); px(18,94,'#ffe6f2',52,9);
   }
 }
-
-function drawCurlyCluster(cx, cy, c1, c2) {
-  px(cx, cy, c1, 4, 3);
-  px(cx+1, cy+1, c2, 2, 2);
-}
+function drawCurlyCluster(cx, cy, c1, c2) { px(cx, cy, c1, 4, 3); px(cx+1, cy+1, c2, 2, 2); }
 
 function drawAvatar() {
   tick++;
-  const bob = Math.sin(tick*0.08)>0.35 ? 1 : 0;
-  const blink = (tick%175)>168;
+  const bob = Math.sin(tick*0.08)>0.35 ? 1 : 0, blink = (tick%175)>168;
   avCtx.clearRect(0,0,88,108);
   drawRoom(state.equipped.room);
 
-  // Aura
   if (state.equipped.aura==='aura_pink' || state.equipped.aura==='aura_hearts') {
     const ph = Math.floor(tick/12)%4;
     [[19,24],[68,26],[17,54],[70,52],[25,11],[62,12]].forEach(([sx,sy],i)=>{
@@ -581,177 +765,100 @@ function drawAvatar() {
 
   const O='#1f0f0a', HD='#392015', HM='#5b3423', HH='#9c6533', HL='#c99352';
   const SK='#f5c9b3', SS='#dfaa90', BL='#f0859f', FR='#cf7c66', LP='#c95b6c', LG='#f6a8b8';
-  const GLD='#f0c965', SV='#e4edf5', SD='#9fb2c4';
-  const hy = bob, ty = bob;
+  const GLD='#f0c965', SV='#e4edf5', SD='#9fb2c4', hy = bob, ty = bob;
 
-  // 1. VOLUMINOUS EXTRA-CURLY BACK HAIR (Cascading spiral curls!)
-  px(27,10+hy,O,34,46);
-  px(24,16+hy,O,40,38);
-  px(22,23+hy,O,44,30);
-  // Scalloped outer curly puffs left & right
-  [[20,25],[19,32],[20,39],[21,46],[23,52],[26,56],
-   [63,25],[64,32],[63,39],[62,46],[60,52],[57,56]].forEach(([x,y])=>{
+  // Back extra-curly hair
+  px(27,10+hy,O,34,46); px(24,16+hy,O,40,38); px(22,23+hy,O,44,30);
+  [[20,25],[19,32],[20,39],[21,46],[23,52],[26,56],[63,25],[64,32],[63,39],[62,46],[60,52],[57,56]].forEach(([x,y])=>{
     px(x,y+hy,O,5,5); px(x+1,y+1+hy,HD,3,3);
   });
   px(28,11+hy,HD,32,44); px(25,17+hy,HD,38,36); px(23,24+hy,HD,42,28);
-  // Spiral curl highlights all along the volume
-  [[22,26],[23,33],[22,40],[24,47],[26,52],
-   [61,26],[60,33],[61,40],[59,47],[57,52]].forEach(([x,y])=>drawCurlyCluster(x,y+hy,HM,HH));
-  [[24,29],[25,36],[25,44],[27,50],
-   [59,29],[58,36],[58,44],[56,50]].forEach(([x,y])=>px(x,y+hy,HL,2,2));
+  [[22,26],[23,33],[22,40],[24,47],[26,52],[61,26],[60,33],[61,40],[59,47],[57,52]].forEach(([x,y])=>drawCurlyCluster(x,y+hy,HM,HH));
+  [[24,29],[25,36],[25,44],[27,50],[59,29],[58,36],[58,44],[56,50]].forEach(([x,y])=>px(x,y+hy,HL,2,2));
 
-  // 2. LEGS & TRENDY SHOES (y = 60..94)
+  // Legs & shoes
   const out = state.equipped.outfit;
   if (out==='outfit_chocolate') {
-    // Low/mid-rise dark-wash flare jeans + chunky platform brown boots
-    px(36,60,'#242a37',16,7);
-    px(36,67,'#2c3445',7,14); px(45,67,'#2c3445',7,14);
-    px(34,78,'#262d3d',9,12); px(45,78,'#262d3d',9,12); // flared leg
-    px(33,84,'#222836',10,6); px(45,84,'#222836',10,6);
-    // Faded thigh wash
-    px(38,65,'#4b566e',3,14); px(47,65,'#4b566e',3,14);
-    px(36,80,'#3e485c',4,8); px(47,80,'#3e485c',4,8);
-    // Platform brown boots
-    px(34,90,'#462519',9,4); px(45,90,'#462519',9,4);
-    px(34,93,'#24120c',9,2); px(45,93,'#24120c',9,2);
+    px(36,60,'#242a37',16,7); px(36,67,'#2c3445',7,14); px(45,67,'#2c3445',7,14);
+    px(34,78,'#262d3d',9,12); px(45,78,'#262d3d',9,12); px(33,84,'#222836',10,6); px(45,84,'#222836',10,6);
+    px(38,65,'#4b566e',3,14); px(47,65,'#4b566e',3,14); px(36,80,'#3e485c',4,8); px(47,80,'#3e485c',4,8);
+    px(34,90,'#462519',9,4); px(45,90,'#462519',9,4); px(34,93,'#24120c',9,2); px(45,93,'#24120c',9,2);
   } else if (out==='outfit_pilates') {
-    // Flared baby-pink yoga leggings + cozy socks & white sneakers
-    px(36,60,'#f79ec2',16,7);
-    px(36,67,'#faafd0',7,15); px(45,67,'#faafd0',7,15);
+    px(36,60,'#f79ec2',16,7); px(36,67,'#faafd0',7,15); px(45,67,'#faafd0',7,15);
     px(34,82,'#f79ec2',9,8); px(45,82,'#f79ec2',9,8);
-    px(35,90,'#ffffff',8,4); px(45,90,'#ffffff',8,4);
-    px(35,93,'#f5c2d7',8,1); px(45,93,'#f5c2d7',8,1);
+    px(35,90,'#fff',8,4); px(45,90,'#fff',8,4); px(35,93,'#f5c2d7',8,1); px(45,93,'#f5c2d7',8,1);
   } else if (out==='outfit_coquette') {
-    // Pleated cream/pink mini skirt + legs + slouch socks + loafers
     px(35,59,'#fff5f8',18,9); px(34,62,'#ffe3ee',20,7);
     px(38,62,'#f2c4d6',1,7); px(43,62,'#f2c4d6',1,7); px(48,62,'#f2c4d6',1,7);
-    px(37,69,SK,5,15); px(46,69,SK,5,15);
-    px(37,83,'#ffffff',5,7); px(46,83,'#ffffff',5,7); // slouch socks
-    px(36,90,'#3b202b',7,4); px(45,90,'#3b202b',7,4); // Mary Janes
-    px(36,93,'#211017',7,1); px(45,93,'#211017',7,1);
+    px(37,69,SK,5,15); px(46,69,SK,5,15); px(37,83,'#fff',5,7); px(46,83,'#fff',5,7);
+    px(36,90,'#3b202b',7,4); px(45,90,'#3b202b',7,4); px(36,93,'#211017',7,1); px(45,93,'#211017',7,1);
   } else if (out==='outfit_clean') {
-    // Wide-leg tailored cream/espresso trousers + sleek sneakers
-    px(35,60,'#d9c5b8',18,7);
-    px(34,67,'#e6d5ca',9,23); px(45,67,'#e6d5ca',9,23);
-    px(37,69,'#cbb5a7',1,20); px(49,69,'#cbb5a7',1,20);
-    px(35,90,'#ffffff',8,4); px(45,90,'#ffffff',8,4);
+    px(35,60,'#d9c5b8',18,7); px(34,67,'#e6d5ca',9,23); px(45,67,'#e6d5ca',9,23);
+    px(37,69,'#cbb5a7',1,20); px(49,69,'#cbb5a7',1,20); px(35,90,'#fff',8,4); px(45,90,'#fff',8,4);
   } else if (out==='outfit_princess') {
-    // Satin mini/midi flared party dress + pink heels
     px(34,59,'#ffb5d5',20,7); px(31,66,'#ffc7e0',26,8); px(29,74,'#ffd8ea',30,7);
     px(29,80,'#ff94c3',30,1); px(38,63,'#fff',1,16); px(49,63,'#fff',1,16);
-    px(37,81,SK,5,9); px(46,81,SK,5,9);
-    px(36,90,'#ff6ea9',6,4); px(46,90,'#ff6ea9',6,4);
+    px(37,81,SK,5,9); px(46,81,SK,5,9); px(36,90,'#ff6ea9',6,4); px(46,90,'#ff6ea9',6,4);
   } else {
-    // Starter outfit_striped: Baggy wide-leg light-wash jeans + chunky white/pink sneakers
-    px(35,60,'#7b94b8',18,7);
-    px(34,67,'#86a0c4',9,23); px(45,67,'#86a0c4',9,23);
+    px(35,60,'#7b94b8',18,7); px(34,67,'#86a0c4',9,23); px(45,67,'#86a0c4',9,23);
     px(36,68,'#a8bfe0',4,19); px(47,68,'#a8bfe0',4,19);
-    px(34,90,'#ffffff',9,4); px(45,90,'#ffffff',9,4);
-    px(35,91,'#ff94c2',7,1); px(46,91,'#ff94c2',7,1);
+    px(34,90,'#fff',9,4); px(45,90,'#fff',9,4); px(35,91,'#ff94c2',7,1); px(46,91,'#ff94c2',7,1);
   }
 
-  // 3. TORSO, WAIST, ARMS & TRENDY TOPS (y = 39..60)
+  // Torso
   px(42,37+ty,SS,4,3); px(42,39+ty,SK,4,2);
-
   if (out==='outfit_chocolate') {
-    // Asymmetrical off-shoulder brown ribbed knit sweater + black strap + hint of waist + belt + brown shoulder bag!
-    px(36,42+ty,'#3d2117',16,15);
-    px(37,43+ty,'#543022',14,12);
-    // Ribbed knit texture
+    px(36,42+ty,'#3d2117',16,15); px(37,43+ty,'#543022',14,12);
     for(let x=38;x<50;x+=3) px(x,44+ty,'#381d13',1,10);
-    // Asymmetrical bare shoulder on right + dark bra strap
-    px(48,40+ty,SK,5,4); px(49,40+ty,'#1e1416',1,3);
-    px(34,42+ty,SK,3,2);
-    // Asymmetrical cropped hem showing hint of midriff + belt!
-    px(43,55+ty,SK,9,4); px(36,55+ty,'#3d2117',7,3);
-    px(35,58+ty,'#331a11',18,2); px(43,58+ty,GLD,2,2); // belt & buckle
-    // Long cozy sleeves + hands
-    px(31,44+ty,'#45261a',5,15); px(52,44+ty,'#45261a',5,15);
-    px(31,59+ty,SK,4,3); px(53,59+ty,SK,4,3);
-    // Brown buckle handbag with heart charm!
-    px(54,60+ty,'#2e160e',2,5); // strap
-    px(51,65+ty,'#2e160e',9,9); px(52,66+ty,'#522d1f',7,7);
+    px(48,40+ty,SK,5,4); px(49,40+ty,'#1e1416',1,3); px(34,42+ty,SK,3,2);
+    px(43,55+ty,SK,9,4); px(36,55+ty,'#3d2117',7,3); px(35,58+ty,'#331a11',18,2); px(43,58+ty,GLD,2,2);
+    px(31,44+ty,'#45261a',5,15); px(52,44+ty,'#45261a',5,15); px(31,59+ty,SK,4,3); px(53,59+ty,SK,4,3);
+    px(54,60+ty,'#2e160e',2,5); px(51,65+ty,'#2e160e',9,9); px(52,66+ty,'#522d1f',7,7);
     px(53,68+ty,GLD,1,2); px(57,68+ty,GLD,1,2); px(55,70+ty,GLD,2,2);
   } else if (out==='outfit_pilates') {
-    // Trendy wrap pilates crop top
-    px(36,42+ty,'#ff8ebb',16,14); px(37,43+ty,'#ffadd0',14,11);
-    px(42,42+ty,SK,4,3); px(38,56+ty,SK,12,4); // midriff
-    px(32,42+ty,'#ff8ebb',4,16); px(52,42+ty,'#ff8ebb',4,16);
-    px(32,58+ty,SK,3,3); px(53,58+ty,SK,3,3);
+    px(36,42+ty,'#ff8ebb',16,14); px(37,43+ty,'#ffadd0',14,11); px(42,42+ty,SK,4,3); px(38,56+ty,SK,12,4);
+    px(32,42+ty,'#ff8ebb',4,16); px(52,42+ty,'#ff8ebb',4,16); px(32,58+ty,SK,3,3); px(53,58+ty,SK,3,3);
   } else if (out==='outfit_coquette') {
-    // Cropped pink knit cardigan with bows
-    px(36,42+ty,'#ff9ec8',16,16); px(38,43+ty,'#ffdceb',12,13);
-    px(43,46+ty,'#ff5c9e',2,1); px(43,51+ty,'#ff5c9e',2,1); // tiny bows
-    px(32,42+ty,'#ff9ec8',4,15); px(52,42+ty,'#ff9ec8',4,15);
-    px(32,57+ty,SK,3,3); px(53,57+ty,SK,3,3);
-    // Mini pink shoulder bag
+    px(36,42+ty,'#ff9ec8',16,16); px(38,43+ty,'#ffdceb',12,13); px(43,46+ty,'#ff5c9e',2,1); px(43,51+ty,'#ff5c9e',2,1);
+    px(32,42+ty,'#ff9ec8',4,15); px(52,42+ty,'#ff9ec8',4,15); px(32,57+ty,SK,3,3); px(53,57+ty,SK,3,3);
     px(53,58+ty,'#ff5c9e',7,7); px(54,59+ty,'#ffc2dc',5,5);
   } else if (out==='outfit_clean') {
-    // White tank + cream oversized blazer
-    px(37,42+ty,'#ffffff',14,18);
-    px(35,41+ty,'#e8d9cf',5,21); px(48,41+ty,'#e8d9cf',5,21);
-    px(31,42+ty,'#e8d9cf',4,15); px(53,42+ty,'#e8d9cf',4,15);
-    px(31,57+ty,SK,3,3); px(54,57+ty,SK,3,3);
-    // Chic tote bag
+    px(37,42+ty,'#fff',14,18); px(35,41+ty,'#e8d9cf',5,21); px(48,41+ty,'#e8d9cf',5,21);
+    px(31,42+ty,'#e8d9cf',4,15); px(53,42+ty,'#e8d9cf',4,15); px(31,57+ty,SK,3,3); px(54,57+ty,SK,3,3);
     px(26,60+ty,'#8c5f45',7,10); px(27,61+ty,'#a67558',5,8); px(28,57+ty,'#8c5f45',3,3);
   } else if (out==='outfit_princess') {
-    px(36,43+ty,'#ff8fc0',16,16); px(39,44+ty,'#ffd6e7',10,12);
-    px(31,42+ty,'#ffc2dc',5,7); px(52,42+ty,'#ffc2dc',5,7);
+    px(36,43+ty,'#ff8fc0',16,16); px(39,44+ty,'#ffd6e7',10,12); px(31,42+ty,'#ffc2dc',5,7); px(52,42+ty,'#ffc2dc',5,7);
     px(32,49+ty,SK,3,9); px(53,49+ty,SK,3,9);
   } else {
-    // Starter: Off-shoulder grey-white striped top
-    px(35,42+ty,'#e9edf2',18,17);
-    px(35,45+ty,'#b4bec9',18,2); px(35,49+ty,'#b4bec9',18,2); px(35,53+ty,'#b4bec9',18,2);
+    px(35,42+ty,'#e9edf2',18,17); px(35,45+ty,'#b4bec9',18,2); px(35,49+ty,'#b4bec9',18,2); px(35,53+ty,'#b4bec9',18,2);
     px(34,40+ty,SK,20,2); px(32,41+ty,SK,3,3); px(53,41+ty,SK,3,3);
-    px(31,43+ty,'#dce2e8',4,14); px(53,43+ty,'#dce2e8',4,14);
-    px(31,47+ty,'#b4bec9',4,2); px(53,47+ty,'#b4bec9',4,2);
-    px(31,51+ty,'#b4bec9',4,2); px(53,51+ty,'#b4bec9',4,2);
-    px(31,57+ty,SK,3,3); px(54,57+ty,SK,3,3);
+    px(31,43+ty,'#dce2e8',4,14); px(53,43+ty,'#dce2e8',4,14); px(31,47+ty,'#b4bec9',4,2); px(53,47+ty,'#b4bec9',4,2);
+    px(31,51+ty,'#b4bec9',4,2); px(53,51+ty,'#b4bec9',4,2); px(31,57+ty,SK,3,3); px(54,57+ty,SK,3,3);
   }
-
-  // Layered Necklaces (Gold/Silver mix like photo)
   const nc = out==='outfit_chocolate' ? GLD : SV;
   px(40,40+ty,nc,8,1); px(41,42+ty,nc,6,1); px(43,44+ty,nc,2,2);
 
-  // 4. HEAD & EXPRESSIVE DOLL FACE (Tapered cute chin!)
+  // Face
   px(34,15+hy,O,20,20); px(36,34+hy,O,16,3); px(38,36+hy,O,12,2);
-  px(35,16+hy,SK,18,18); px(37,33+hy,SK,14,3); px(39,35+hy,SK,10,2);
-  px(35,16+hy,SS,18,2);
-
-  // Earrings
+  px(35,16+hy,SK,18,18); px(37,33+hy,SK,14,3); px(39,35+hy,SK,10,2); px(35,16+hy,SS,18,2);
   const ec = out==='outfit_chocolate' ? GLD : SV;
   px(33,27+hy,ec,1,3); px(34,29+hy,SD,1,1); px(54,27+hy,ec,1,3); px(53,29+hy,SD,1,1);
-
-  // Brows
   px(36,22+hy,HD,5,1); px(47,22+hy,HD,5,1);
-
-  // Expressive Almond Eyes with winged lashes!
   if (blink) { px(36,26+hy,O,5,1); px(47,26+hy,O,5,1); }
   else {
-    px(35,24+hy,O,6,1); px(35,25+hy,O,1,1); // lash wing
-    px(36,25+hy,'#fff',5,4); px(37,25+hy,'#4a2513',3,4); px(38,26+hy,'#753f24',2,2); px(37,25+hy,'#fff',1,1);
-    px(47,24+hy,O,6,1); px(52,25+hy,O,1,1);
-    px(47,25+hy,'#fff',5,4); px(48,25+hy,'#4a2513',3,4); px(48,26+hy,'#753f24',2,2); px(48,25+hy,'#fff',1,1);
+    px(35,24+hy,O,6,1); px(35,25+hy,O,1,1); px(36,25+hy,'#fff',5,4); px(37,25+hy,'#4a2513',3,4); px(38,26+hy,'#753f24',2,2); px(37,25+hy,'#fff',1,1);
+    px(47,24+hy,O,6,1); px(52,25+hy,O,1,1); px(47,25+hy,'#fff',5,4); px(48,25+hy,'#4a2513',3,4); px(48,26+hy,'#753f24',2,2); px(48,25+hy,'#fff',1,1);
   }
-  // Blush, Freckles & Glossy Lips
-  px(35,29+hy,BL,3,2); px(50,29+hy,BL,3,2);
-  px(37,29+hy,FR); px(40,30+hy,FR); px(47,30+hy,FR); px(50,29+hy,FR);
-  px(43,30+hy,SS,2,1);
-  px(42,33+hy,LP,4,1); px(43,34+hy,LG,2,1);
+  px(35,29+hy,BL,3,2); px(50,29+hy,BL,3,2); px(37,29+hy,FR); px(40,30+hy,FR); px(47,30+hy,FR); px(50,29+hy,FR);
+  px(43,30+hy,SS,2,1); px(42,33+hy,LP,4,1); px(43,34+hy,LG,2,1);
 
-  // 5. FRONT CURLY HAIR & SPIRAL FRAMING CURLS
-  px(31,10+hy,O,26,6); px(32,11+hy,HD,24,6);
-  px(35,11+hy,HM,7,3); px(46,11+hy,HM,7,3); px(43,11+hy,SK,2,4); // middle part!
-  // Framing spiral curls down cheeks & chest
-  [[30,15],[29,21],[28,28],[29,35],[30,42],[31,48],
-   [53,15],[54,21],[55,28],[54,35],[53,42],[52,48]].forEach(([x,y])=>{
+  // Front curly hair
+  px(31,10+hy,O,26,6); px(32,11+hy,HD,24,6); px(35,11+hy,HM,7,3); px(46,11+hy,HM,7,3); px(43,11+hy,SK,2,4);
+  [[30,15],[29,21],[28,28],[29,35],[30,42],[31,48],[53,15],[54,21],[55,28],[54,35],[53,42],[52,48]].forEach(([x,y])=>{
     px(x,y+hy,HD,5,6); drawCurlyCluster(x+1,y+1+hy,HM,HH);
   });
-  px(32,16+hy,HL,2,3); px(54,16+hy,HL,2,3);
-  px(29,25+hy,HL,2,3); px(57,25+hy,HL,2,3);
-  px(30,39+hy,HL,2,3); px(56,39+hy,HL,2,3);
+  px(32,16+hy,HL,2,3); px(54,16+hy,HL,2,3); px(29,25+hy,HL,2,3); px(57,25+hy,HL,2,3); px(30,39+hy,HL,2,3); px(56,39+hy,HL,2,3);
 
-  // 6. HEADWEAR
   const hd = state.equipped.head;
   if (hd==='head_clips') { px(32,17+hy,'#ff77b0',3,2); px(33,16+hy,GLD); px(53,17+hy,'#ff77b0',3,2); px(54,16+hy,GLD); }
   else if (hd==='head_bow') { px(49,8+hy,'#ff5c9e',9,5); px(51,9+hy,'#ff9ec8',5,3); px(53,10+hy,'#ffe0ee',2,1); }
@@ -762,45 +869,98 @@ function drawAvatar() {
     px(37,8+hy,GLD,14,3); px(38,6+hy,'#ffe27a',2,3); px(43,5+hy,'#ffe27a',2,4); px(48,6+hy,'#ffe27a',2,3); px(43,8+hy,'#ff5c9e',2,2);
   }
 
-  // 7. PETS (DOGS + BUNNY + KITTY!)
+  // Pets (Dogs + Bunny + Kitty)
   const pet = state.equipped.pet, hop = Math.floor(tick/18)%2, wag = Math.floor(tick/10)%2;
   if (pet==='pet_poodle') {
-    const py=80-hop;
-    // Curly apricot/caramel poodle puppy!
-    px(10,py+2,'#c98349',10,9); px(8,py+3,'#b36e37',3,6); px(19,py+3,'#b36e37',3,6); // fluffy ears
-    px(11,py,'#df9b5f',8,4); // curly top puff
-    px(12,py+4,'#2b1610'); px(17,py+4,'#2b1610'); px(14,py+6,'#2b1610',2,1);
-    px(11,py+9,'#ff5c9e',8,1); // pink collar
-    px(11,py+10,'#df9b5f',8,5); px(8,py+11+wag,'#df9b5f',3,3); // puff tail
+    const py=80-hop; px(10,py+2,'#c98349',10,9); px(8,py+3,'#b36e37',3,6); px(19,py+3,'#b36e37',3,6);
+    px(11,py,'#df9b5f',8,4); px(12,py+4,'#2b1610'); px(17,py+4,'#2b1610'); px(14,py+6,'#2b1610',2,1);
+    px(11,py+9,'#ff5c9e',8,1); px(11,py+10,'#df9b5f',8,5); px(8,py+11+wag,'#df9b5f',3,3);
   } else if (pet==='pet_corgi') {
-    const py=81-hop;
-    // Cute golden & white Corgi!
-    px(9,py,'#e58f42',3,4); px(18,py,'#e58f42',3,4); // perky ears
-    px(10,py+1,'#ffc2d1',1,2); px(19,py+1,'#ffc2d1',1,2);
-    px(10,py+3,'#f09b4d',10,7); px(13,py+5,'#fff',4,5); // white snout/blaze
-    px(12,py+5,'#2b1610'); px(17,py+5,'#2b1610'); px(14,py+7,'#2b1610',2,1);
-    px(10,py+10,'#f09b4d',10,4); px(12,py+10,'#fff',6,4); // white chest
-    px(8,py+10+wag,'#f09b4d',2,2); // stubby wagging tail
+    const py=81-hop; px(9,py,'#e58f42',3,4); px(18,py,'#e58f42',3,4); px(10,py+1,'#ffc2d1',1,2); px(19,py+1,'#ffc2d1',1,2);
+    px(10,py+3,'#f09b4d',10,7); px(13,py+5,'#fff',4,5); px(12,py+5,'#2b1610'); px(17,py+5,'#2b1610'); px(14,py+7,'#2b1610',2,1);
+    px(10,py+10,'#f09b4d',10,4); px(12,py+10,'#fff',6,4); px(8,py+10+wag,'#f09b4d',2,2);
   } else if (pet==='pet_maltese') {
-    const py=81-hop;
-    // Fluffy white Maltese puppy with pink top-knot bow!
-    px(10,py+2,'#ffffff',10,9); px(8,py+4,'#f0e6ec',3,5); px(19,py+4,'#f0e6ec',3,5);
-    px(13,py,'#ff5c9e',4,2); // pink bow!
-    px(12,py+5,'#2b1610'); px(17,py+5,'#2b1610'); px(14,py+7,'#2b1610',2,1);
-    px(11,py+10,'#ffffff',8,4); px(8,py+10+wag,'#ffffff',3,2);
+    const py=81-hop; px(10,py+2,'#fff',10,9); px(8,py+4,'#f0e6ec',3,5); px(19,py+4,'#f0e6ec',3,5);
+    px(13,py,'#ff5c9e',4,2); px(12,py+5,'#2b1610'); px(17,py+5,'#2b1610'); px(14,py+7,'#2b1610',2,1);
+    px(11,py+10,'#fff',8,4); px(8,py+10+wag,'#fff',3,2);
   } else if (pet==='pet_bunny') {
-    const py=79-hop;
-    px(11,py,'#fff',2,6); px(16,py,'#fff',2,6); px(12,py+1,'#ffb3d1',1,4);
+    const py=79-hop; px(11,py,'#fff',2,6); px(16,py,'#fff',2,6); px(12,py+1,'#ffb3d1',1,4);
     px(10,py+6,'#fff',9,9); px(12,py+8,'#4a2436'); px(16,py+8,'#4a2436'); px(14,py+9,'#ff7eb6'); px(8,py+12,'#f5e6ed',2,2);
   } else if (pet==='pet_kitty') {
-    const py=81-hop;
-    px(10,py+1,'#ffe6f0',2,3); px(17,py+1,'#ffe6f0',2,3); px(10,py+3,'#fff5f9',9,10);
+    const py=81-hop; px(10,py+1,'#ffe6f0',2,3); px(17,py+1,'#ffe6f0',2,3); px(10,py+3,'#fff5f9',9,10);
     px(12,py+6,'#4a2436'); px(16,py+6,'#4a2436'); px(14,py+7,'#ff7eb6',2,1); px(12,py+9,'#ff5c9e',5,1); px(19,py+9+wag,'#ffd6e7',2,3);
   }
 
   particles = particles.filter(p=>p.life>0);
   particles.forEach(p=>{ p.x+=p.vx; p.y+=p.vy; p.life--; p.heart ? heart(p.x,p.y,'#ff4f97') : px(p.x,p.y,'#ffe066',2,2); });
   requestAnimationFrame(drawAvatar);
+}
+
+// Weight Functions
+function updateWeight(newW) {
+  const val = Math.round(Math.max(35, Math.min(90, newW)) * 10) / 10;
+  state.weight = val;
+  const td = todayStr();
+  const idx = state.weightHistory.findIndex(x=>x.date===td);
+  if (idx > -1) state.weightHistory[idx].w = val;
+  else state.weightHistory.push({ date: td, w: val });
+  if (state.weightHistory.length > 10) state.weightHistory = state.weightHistory.slice(-10);
+  saveState(); renderWeight();
+}
+function nudgeWeight(delta) { playChime('task'); updateWeight((state.weight || 48) + delta); }
+function openWeightModal() { document.getElementById('weightInput').value = state.weight.toFixed(1); document.getElementById('weightModal').classList.add('open'); }
+function saveWeightInput() {
+  const v = parseFloat(document.getElementById('weightInput').value);
+  if (isNaN(v) || v < 35 || v > 90) return alert('נא להזין משקל תקין 🌸');
+  updateWeight(v); closeModal('weightModal'); playChime('task');
+  if (v >= 50 && v <= 55) { launchConfetti(); showToast('🏆 הגעת לטווח היעד 50–55 ק״ג!'); }
+}
+function renderWeight() {
+  const w = Number(state.weight || 48).toFixed(1);
+  document.getElementById('weightVal').textContent = w;
+  // Progress from 48 to 52.5 (center of 50-55 target)
+  const pct = Math.max(4, Math.min(100, Math.round(((state.weight - 47.5) / (52.5 - 47.5)) * 100)));
+  document.getElementById('weightBar').style.width = `${pct}%`;
+  let msg = '';
+  if (state.weight < 50) msg = `עוד ${(50 - state.weight).toFixed(1)} ק״ג לכניסה לטווח היעד (50–55 ק״ג) 💪`;
+  else if (state.weight <= 55) msg = '✨ את בטווח היעד שלך (50–55 ק״ג)! ממשיכים לשמור ולחזק שריר!';
+  else msg = 'מעל 55 ק״ג — שומרים על איזון ואנרגיה גבוהה 🌸';
+  document.getElementById('weightStatusMsg').textContent = msg;
+  document.getElementById('weightLog').innerHTML = (state.weightHistory || []).slice(-4).reverse().map(e => {
+    const [,m,d] = e.date.split('-');
+    return `<span class="weight-chip">${d}/${m}: ${Number(e.w).toFixed(1)} ק״ג</span>`;
+  }).join('');
+}
+
+// Guide Functions
+function toggleGuideStep(key) {
+  state.guideChecks[key] = !state.guideChecks[key];
+  if (state.guideChecks[key]) playChime('task');
+  saveState(); renderGuide();
+}
+function resetGuideChecks() {
+  state.guideChecks = {}; saveState(); renderGuide();
+}
+function renderGuide() {
+  document.getElementById('guideTabs').innerHTML = Object.entries(GUIDE_DATA).map(([k,g])=>
+    `<button class="filter-pill ${guideTab===k?'active':''}" onclick="guideTab='${k}';renderGuide()">${g.label}</button>`
+  ).join('');
+  const cur = GUIDE_DATA[guideTab];
+  document.getElementById('guideContent').innerHTML = `
+    <div class="guide-rule">💡 ${cur.rule}</div>
+    ${cur.sections.map((sec, si) => `
+      <div class="guide-box">
+        <h4>${sec.title}</h4>
+        ${sec.steps.map((st, idx) => {
+          const key = `${guideTab}_${si}_${idx}`, done = !!state.guideChecks[key];
+          return `<div class="guide-step ${done?'done':''}" onclick="toggleGuideStep('${key}')">
+            <div class="g-chk">${done?'✓':''}</div>
+            <div>${st}</div>
+          </div>`;
+        }).join('')}
+      </div>
+    `).join('')}
+  `;
 }
 
 function doneCount() { return state.tasks.filter(t=>t.completed).length; }
@@ -909,6 +1069,9 @@ function renderAll() {
   document.getElementById('xpBar').style.width = `${Math.min(100, Math.round(state.xp/need*100))}%`;
   document.getElementById('levelTitleBadge').textContent = `✨ רמה ${state.level}: ${LEVEL_TITLES[Math.min(state.level-1,LEVEL_TITLES.length-1)]}`;
   document.getElementById('dailyQuoteText').textContent = QUOTES[Math.floor(Date.now()/86400000)%QUOTES.length];
+
+  renderWeight();
+  renderGuide();
 
   document.getElementById('statsContainer').innerHTML = Object.entries(CATEGORIES).map(([k,c])=>{
     const v = state.stats[k]||10, lv = Math.floor(v/25)+1, pct = Math.min(100,((v%25)/25)*100||12);
