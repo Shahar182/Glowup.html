@@ -11,7 +11,6 @@
     :root {
       --bg: linear-gradient(135deg, #fff0f6 0%, #ffe3ee 50%, #fff7fa 100%);
       --card: #fffdfd;
-      --pink-pastel: #ffd6e7;
       --pink-bubble: #ff6ea9;
       --pink-deep: #e04687;
       --berry: #7d2852;
@@ -24,8 +23,7 @@
     html, body {
       margin: 0; padding: 0; width: 100%; max-width: 100%; overflow-x: hidden;
       font-family: 'Heebo', system-ui, sans-serif;
-      background: var(--bg); background-attachment: fixed; color: var(--text);
-      min-height: 100vh;
+      background: var(--bg); background-attachment: fixed; color: var(--text); min-height: 100vh;
     }
     body::before {
       content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 0; opacity: 0.25;
@@ -33,19 +31,11 @@
     }
     .pixel-font { font-family: 'Silkscreen', 'Heebo', monospace; }
     #confettiCanvas { position: fixed; inset: 0; pointer-events: none; z-index: 9999; }
-    .app-container {
-      position: relative; z-index: 1; width: 100%; max-width: 1140px;
-      margin: 0 auto; padding: 12px 12px 44px;
-    }
-    .pixel-card {
-      background: var(--card); border: 3px solid var(--border);
-      border-radius: 18px; box-shadow: var(--shadow); width: 100%;
-    }
-    /* Header */
+    .app-container { position: relative; z-index: 1; width: 100%; max-width: 1140px; margin: 0 auto; padding: 12px 12px 44px; }
+    .pixel-card { background: var(--card); border: 3px solid var(--border); border-radius: 18px; box-shadow: var(--shadow); width: 100%; }
     .top-header {
       display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
-      gap: 10px; padding: 12px 14px; margin-bottom: 12px;
-      background: linear-gradient(180deg, #fff 0%, #fff2f8 100%);
+      gap: 10px; padding: 12px 14px; margin-bottom: 12px; background: linear-gradient(180deg, #fff 0%, #fff2f8 100%);
     }
     .brand { display: flex; align-items: center; gap: 10px; }
     .brand-icon {
@@ -67,8 +57,7 @@
     .hud-pill.streak { background: #fff1ec; border-color: #ff9c82; box-shadow: 0 2px 0 #ec7f63; color: #9e3117; }
     .icon-btn {
       cursor: pointer; border: 2px solid var(--border); background: #fff; color: var(--berry);
-      border-radius: 10px; padding: 5px 9px; font-size: 0.95rem; font-family: inherit;
-      box-shadow: 0 2px 0 #f2b4cd;
+      border-radius: 10px; padding: 5px 9px; font-size: 0.95rem; font-family: inherit; box-shadow: 0 2px 0 #f2b4cd;
     }
     .btn-pink {
       cursor: pointer; border: 2px solid #d94684; color: #fff; border-radius: 13px;
@@ -86,19 +75,17 @@
       padding: 10px 14px; margin-bottom: 14px; text-align: center; font-size: 0.88rem;
       font-weight: 600; color: var(--berry); background: linear-gradient(90deg,#fff5fa,#ffe9f3,#fff5fa);
     }
-    /* Mobile-First Layout */
     .main-grid { display: flex; flex-direction: column; gap: 14px; width: 100%; }
     @media (min-width: 940px) {
       .main-grid { display: grid; grid-template-columns: 360px 1fr; gap: 18px; align-items: start; }
     }
-    /* Avatar Card */
     .avatar-card { padding: 14px; text-align: center; }
     .stage-wrapper {
       position: relative; background: #ffe8f2; border: 3px solid #f4a4c4; border-radius: 16px;
       padding: 10px; display: flex; justify-content: center; align-items: center; overflow: hidden;
     }
     #avatarCanvas {
-      width: 210px; max-width: 100%; height: auto; aspect-ratio: 80/88;
+      width: 230px; max-width: 100%; height: auto; aspect-ratio: 88/108;
       image-rendering: pixelated; image-rendering: crisp-edges; border-radius: 10px; display: block;
     }
     .level-title-badge {
@@ -118,7 +105,6 @@
       opacity: 0; pointer-events: none; transition: all 0.25s; z-index: 5;
     }
     .avatar-toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
-    /* Stats */
     .stats-card { padding: 14px; margin-top: 14px; }
     .section-title { margin: 0 0 10px 0; font-size: 1.02rem; font-weight: 800; color: var(--berry); }
     .stat-row { margin-bottom: 9px; }
@@ -126,7 +112,6 @@
     .stat-header { display: flex; justify-content: space-between; font-size: 0.82rem; font-weight: 700; margin-bottom: 3px; }
     .stat-track { height: 10px; background: #fff0f6; border: 2px solid #f0b5cc; border-radius: 999px; overflow: hidden; }
     .stat-fill { height: 100%; border-radius: 999px; transition: width 0.4s; }
-    /* Tabs */
     .nav-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; }
     @media (min-width: 650px) { .nav-tabs { grid-template-columns: repeat(4, 1fr); } }
     .tab-btn {
@@ -139,7 +124,6 @@
     }
     .tab-content { display: none; }
     .tab-content.active { display: block; }
-    /* Quests */
     .daily-goal-box { padding: 13px 14px; margin-bottom: 12px; }
     .daily-goal-top { display: flex; justify-content: space-between; font-weight: 800; font-size: 0.86rem; margin-bottom: 6px; gap: 6px; flex-wrap: wrap; }
     .filter-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
@@ -171,14 +155,12 @@
       cursor: pointer; background: #fff4f9; border: 1.5px solid #f3bfd4; color: var(--muted);
       width: 27px; height: 27px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 0.78rem;
     }
-    /* Journal */
     .journal-card { padding: 14px; margin-top: 12px; }
     .journal-row { display: flex; gap: 8px; margin-top: 8px; }
     .pixel-input {
       flex: 1; min-width: 0; width: 100%; padding: 9px 12px; border-radius: 12px;
       border: 2px solid #f2b4cd; background: #fffafd; font-family: inherit; font-size: 0.9rem; color: var(--text); outline: none;
     }
-    /* Shop & Wardrobe */
     .shop-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
     @media (min-width: 650px) { .shop-grid { grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); } }
     .shop-item {
@@ -189,7 +171,6 @@
     .shop-icon { font-size: 1.7rem; height: 40px; display: flex; align-items: center; justify-content: center; background: #fff7fb; border-radius: 10px; border: 1px dashed #f4b7cf; }
     .shop-name { font-weight: 800; font-size: 0.85rem; color: var(--berry); }
     .shop-desc { font-size: 0.72rem; color: var(--muted); line-height: 1.25; }
-    /* Calendar */
     .calendar-card { padding: 14px; }
     .cal-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
     .cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; text-align: center; }
@@ -203,7 +184,6 @@
     .cal-day.goal-met { background: linear-gradient(180deg,#ffe3f0,#ffd1e6); border-color: #ff85b8; }
     .cal-heart { font-size: 0.72rem; line-height: 1; }
     .day-detail-box { margin-top: 10px; padding: 10px; border-radius: 12px; background: #fff5fa; border: 2px dashed #f2a9c7; font-size: 0.85rem; }
-    /* Modals */
     .modal-backdrop {
       position: fixed; inset: 0; background: rgba(94,34,62,0.45); backdrop-filter: blur(3px);
       z-index: 1000; display: none; align-items: center; justify-content: center; padding: 14px;
@@ -244,7 +224,7 @@
       <section class="pixel-card avatar-card">
         <div class="stage-wrapper">
           <div id="avatarToast" class="avatar-toast"></div>
-          <canvas id="avatarCanvas" width="80" height="88"></canvas>
+          <canvas id="avatarCanvas" width="88" height="108"></canvas>
         </div>
         <div id="levelTitleBadge" class="level-title-badge"></div>
         <div class="xp-container">
@@ -391,12 +371,12 @@
 <script>
 const STORAGE_KEY = 'glowUpRpgState_v1';
 const CATEGORIES = {
-  vitality: { name: 'גוף ובריאות', en: 'Vitality', icon: '💧', color: '#ff6f91' },
-  glow:     { name: 'טיפוח ויופי', en: 'Glow', icon: '✨', color: '#ff85b3' },
-  mind:     { name: 'מיינדסט ונפש', en: 'Mind', icon: '🧘‍♀️', color: '#b47aea' },
-  skill:    { name: 'אינטלקט וצמיחה', en: 'Skill', icon: '📚', color: '#5c9dff' },
-  order:    { name: 'סדר וכסף', en: 'Order', icon: '🧺', color: '#45b7a0' },
-  charisma: { name: 'חברה וכריזמה', en: 'Charisma', icon: '💬', color: '#f79d5c' }
+  vitality: { name: 'גוף ובריאות', icon: '💧', color: '#ff6f91' },
+  glow:     { name: 'טיפוח ויופי', icon: '✨', color: '#ff85b3' },
+  mind:     { name: 'מיינדסט ונפש', icon: '🧘‍♀️', color: '#b47aea' },
+  skill:    { name: 'אינטלקט וצמיחה', icon: '📚', color: '#5c9dff' },
+  order:    { name: 'סדר וכסף', icon: '🧺', color: '#45b7a0' },
+  charisma: { name: 'חברה וכריזמה', icon: '💬', color: '#f79d5c' }
 };
 const LEVEL_TITLES = ['מתחילה זוהרת','פרח בהתהוות','כוכבת עולה','מאסטרית הרגלים','מוזת הגלואפ','נסיכת הסטייל','אלת הזוהר הוורודה'];
 const QUOTES = [
@@ -431,28 +411,36 @@ const DEFAULT_TASKS = [
   { id:'t21', title:'יציאה קטנה מאזור הנוחות השבוע', category:'charisma', xp:30, coins:25, completed:false }
 ];
 const ITEMS = [
-  { id:'outfit_striped', slot:'outfit', name:'חולצת פסים אוף-שולדר', desc:'לוק ביתי נעים בהשראתך', icon:'👚', price:0, reqLevel:1 },
-  { id:'outfit_chocolate', slot:'outfit', name:'סוודר שוקולד וג׳ינס פלייר', desc:'קז׳ואל שיק עם תיק קטן', icon:'🤎', price:50, reqLevel:1 },
-  { id:'outfit_pinkset', slot:'outfit', name:'קפוצ׳ון ורוד וחצאית פסטל', desc:'לוק Cozy Pink חלומי', icon:'🎀', price:85, reqLevel:2 },
-  { id:'outfit_chic', slot:'outfit', name:'בלייזר ורוד ומכנסיים מחויטים', desc:'סטייל של בוסית מצליחה', icon:'💼', price:130, reqLevel:3 },
-  { id:'outfit_princess', slot:'outfit', name:'שמלת נסיכת סאטן ורודה', desc:'שמלת קסם חגיגית', icon:'👗', price:200, reqLevel:4 },
-  { id:'head_none', slot:'head', name:'ללא אביזר ראש', desc:'תלתלים חופשיים', icon:'🌀', price:0, reqLevel:1 },
-  { id:'head_clips', slot:'head', name:'סיכות כוכבים ורודות', desc:'סיכות פיקסל מתוקות', icon:'🌟', price:35, reqLevel:1 },
-  { id:'head_bow', slot:'head', name:'סרט קטיפה ורוד', desc:'סרט נשי ורך לשיער', icon:'🎀', price:65, reqLevel:2 },
-  { id:'head_headphones', slot:'head', name:'אוזניות ורודות אלחוטיות', desc:'לפודקאסט והליכות', icon:'🎧', price:110, reqLevel:3 },
-  { id:'head_tiara', slot:'head', name:'כתר נסיכה מנצנץ', desc:'כתר מלכותי לאלת הגלואפ', icon:'👑', price:180, reqLevel:4 },
-  { id:'pet_none', slot:'pet', name:'ללא חיית מחמד', desc:'שטח פנוי', icon:'⬜', price:0, reqLevel:1 },
-  { id:'pet_bunny', slot:'pet', name:'ארנבון לבן מתוק', desc:'מקפץ לצידך בחדר', icon:'🐰', price:90, reqLevel:2 },
-  { id:'pet_kitty', slot:'pet', name:'חתלתול ורוד-שמנת', desc:'גור קטן עם סרט ורוד', icon:'🐱', price:140, reqLevel:3 },
+  // Outfits (Contemporary trendy style!)
+  { id:'outfit_striped', slot:'outfit', name:'אוף-שולדר פסים ובאגי ג׳ינס', desc:'לוק יומיומי נינוח וטרנדי', icon:'👚', price:0, reqLevel:1 },
+  { id:'outfit_chocolate', slot:'outfit', name:'סוודר שוקולד, פלייר ותיק צד', desc:'בול כמו בתמונה — Y2K שיק חם', icon:'🤎', price:45, reqLevel:1 },
+  { id:'outfit_pilates', slot:'outfit', name:'סט פילאטיס ורוד בייבי', desc:'טופ מעטפת וטייץ פלייר אסתטי', icon:'🩰', price:75, reqLevel:1 },
+  { id:'outfit_coquette', slot:'outfit', name:'קרדיגן קוקט וחצאית פליסה', desc:'סטייל פינטרסט עם גרביים ולואפרס', icon:'🎀', price:105, reqLevel:2 },
+  { id:'outfit_clean', slot:'outfit', name:'בלייזר אוברסייז ומכנס מחויט', desc:'לוק Clean Girl עם תיק טוט', icon:'🤍', price:145, reqLevel:3 },
+  { id:'outfit_princess', slot:'outfit', name:'שמלת סאטן ורודה חגיגית', desc:'מיני סאטן מנצנצת לרמות גבוהות', icon:'👗', price:200, reqLevel:4 },
+  // Headwear
+  { id:'head_none', slot:'head', name:'ללא אביזר ראש', desc:'תלתלים מלאים וטבעיים', icon:'🌀', price:0, reqLevel:1 },
+  { id:'head_clips', slot:'head', name:'סיכות כוכבים מתוקות', desc:'סיכות זהב/ורוד בצדדים', icon:'🌟', price:35, reqLevel:1 },
+  { id:'head_bow', slot:'head', name:'סרט סאטן קוקט', desc:'פפיון ורוד טרנדי בשיער', icon:'🎀', price:60, reqLevel:2 },
+  { id:'head_headphones', slot:'head', name:'אוזניות Max ורודות', desc:'סטייל אסתטי להליכות ופודקאסט', icon:'🎧', price:100, reqLevel:2 },
+  { id:'head_tiara', slot:'head', name:'כתר נסיכה מנצנץ', desc:'כתר עדין לאלת הגלואפ', icon:'👑', price:175, reqLevel:4 },
+  // Pets (Dogs + Cute Friends!)
+  { id:'pet_none', slot:'pet', name:'ללא חיית מחמד', desc:'שטח פנוי בחדר', icon:'⬜', price:0, reqLevel:1 },
+  { id:'pet_poodle', slot:'pet', name:'פודל מתולתל קרמל', desc:'גור טוי פודל צמרירי וחמוד', icon:'🐩', price:80, reqLevel:1 },
+  { id:'pet_corgi', slot:'pet', name:'כלבלב קורגי שמח', desc:'קורגי זהוב עם אוזניים זקופות', icon:'🐶', price:105, reqLevel:2 },
+  { id:'pet_maltese', slot:'pet', name:'גור מלטז עם פפיון', desc:'כלבלב לבן רך עם סרט ורוד', icon:'🦴', price:130, reqLevel:2 },
+  { id:'pet_bunny', slot:'pet', name:'ארנבון לבן מתוק', desc:'מקפץ בעדינות לצידך', icon:'🐰', price:90, reqLevel:2 },
+  { id:'pet_kitty', slot:'pet', name:'חתלתול ורוד-שמנת', desc:'גור קטן עם קולר ורוד', icon:'🐱', price:115, reqLevel:3 },
+  // Aura & Rooms
   { id:'aura_none', slot:'aura', name:'ללא הילה', desc:'מראה נקי', icon:'🫧', price:0, reqLevel:1 },
-  { id:'aura_pink', slot:'aura', name:'הילת גלואפ ורודה', desc:'נצנוצי קסם ורודים', icon:'✨', price:120, reqLevel:2 },
-  { id:'aura_hearts', slot:'aura', name:'הילת לבבות וכוכבים', desc:'אנרגיה זוהרת', icon:'💖', price:210, reqLevel:4 },
-  { id:'room_basic', slot:'room', name:'חדר ביתי פשוט', desc:'חדר התחלה שלו', icon:'🛏️', price:0, reqLevel:1 },
-  { id:'room_fairy', slot:'room', name:'חדר עם גרילנדות וצמחים', desc:'אורות חמים ואווירת אינדי', icon:'🪴', price:80, reqLevel:2 },
-  { id:'room_vanity', slot:'room', name:'סטודיו ביוטי ורוד', desc:'מראת איפור מוארת', icon:'🪞', price:150, reqLevel:3 },
-  { id:'room_royal', slot:'room', name:'לופט חלומי עם כוכבים', desc:'חלון קשת לשמי כוכבים', icon:'🏰', price:240, reqLevel:5 }
+  { id:'aura_pink', slot:'aura', name:'הילת נצנוצים ורודה', desc:'אור פיקסל זוהר סביבך', icon:'✨', price:110, reqLevel:2 },
+  { id:'aura_hearts', slot:'aura', name:'הילת לבבות וכוכבים', desc:'אנרגיה זוהרת של אהבה עצמית', icon:'💖', price:190, reqLevel:4 },
+  { id:'room_basic', slot:'room', name:'חדר ביתי נעים', desc:'חדר התחלה שלו', icon:'🛏️', price:0, reqLevel:1 },
+  { id:'room_fairy', slot:'room', name:'חדר עם גרילנדות וצמחים', desc:'אורות חמים ואווירת פינטרסט', icon:'🪴', price:80, reqLevel:2 },
+  { id:'room_vanity', slot:'room', name:'סטודיו ביוטי ורוד', desc:'מראת איפור מוארת ושידה', icon:'🪞', price:145, reqLevel:3 },
+  { id:'room_royal', slot:'room', name:'לופט חלומי עם כוכבים', desc:'חלון קשת לשמי לילה ורודים', icon:'🏰', price:230, reqLevel:5 }
 ];
-const SLOT_LABELS = { all:'הכול', outfit:'תלבושות', head:'שיער וראש', pet:'חיית מחמד', aura:'הילה', room:'חדר' };
+const SLOT_LABELS = { all:'הכול', outfit:'בגדים', head:'שיער', pet:'חיות וכלבים', aura:'הילה', room:'חדר' };
 
 function todayStr() {
   const d = new Date();
@@ -460,7 +448,7 @@ function todayStr() {
 }
 function defaultState() {
   return {
-    level:1, xp:0, coins:30,
+    level:1, xp:0, coins:40,
     stats:{ vitality:10, glow:10, mind:10, skill:10, order:10, charisma:10 },
     streak:0, bestStreak:0, lastActiveDate:todayStr(),
     tasks:JSON.parse(JSON.stringify(DEFAULT_TASKS)),
@@ -479,8 +467,10 @@ let state = (() => {
       unlockedItems:Array.isArray(p.unlockedItems)?Array.from(new Set([...d.unlockedItems,...p.unlockedItems])):d.unlockedItems };
   } catch { return defaultState(); }
 })();
-let catFilter='all', wardFilter='all', shopFilter='all', calDate=new Date(), selCalDate=todayStr();
+// Safety fallback if user had an old item id
+if (!ITEMS.some(i=>i.id===state.equipped.outfit)) state.equipped.outfit = 'outfit_striped';
 
+let catFilter='all', wardFilter='all', shopFilter='all', calDate=new Date(), selCalDate=todayStr();
 function saveState() { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }
 function checkNewDay() {
   const t = todayStr();
@@ -489,8 +479,7 @@ function checkNewDay() {
     const prev = state.history[state.lastActiveDate];
     if (diff > 1 || !prev || !prev.goalMet) state.streak = 0;
     state.tasks = state.tasks.map(x => ({ ...x, completed:false }));
-    state.lastActiveDate = t;
-    saveState();
+    state.lastActiveDate = t; saveState();
   }
 }
 function xpNeeded(lvl) { return 100 + (lvl - 1) * 45; }
@@ -527,150 +516,286 @@ function launchConfetti() {
   })();
 }
 
-// Pixel Art Avatar Engine
+// ==================================================
+// UPGRADED 88x108 PIXEL ART AVATAR (CURLIER + CHIC!)
+// ==================================================
 const avCanvas = document.getElementById('avatarCanvas'), avCtx = avCanvas.getContext('2d');
 let tick=0, particles=[], toastTimer=null;
 function showToast(txt) {
-  const el = document.getElementById('avatarToast');
-  el.textContent = txt; el.classList.add('show');
+  const el = document.getElementById('avatarToast'); el.textContent = txt; el.classList.add('show');
   clearTimeout(toastTimer); toastTimer = setTimeout(()=>el.classList.remove('show'), 2000);
 }
 function spawnCelebrate() {
-  for(let i=0;i<14;i++) particles.push({ x:20+Math.random()*40, y:25+Math.random()*35, vy:-0.4-Math.random()*0.4, vx:(Math.random()-0.5)*0.35, life:45+Math.random()*20, heart:Math.random()>0.4 });
+  for(let i=0;i<15;i++) particles.push({ x:22+Math.random()*44, y:28+Math.random()*40, vy:-0.42-Math.random()*0.4, vx:(Math.random()-0.5)*0.35, life:48+Math.random()*20, heart:Math.random()>0.4 });
 }
 function px(x,y,c,w=1,h=1) { avCtx.fillStyle=c; avCtx.fillRect(Math.round(x),Math.round(y),w,h); }
 function heart(x,y,c) { px(x-1,y-1,c); px(x+1,y-1,c); px(x-2,y,c,5,1); px(x-1,y+1,c,3,1); px(x,y+2,c); }
 
 function drawRoom(id) {
   if (id==='room_basic') {
-    px(0,0,'#ffeef5',80,72); px(0,72,'#f5d4c3',80,16); px(0,71,'#d8a894',80,1);
-    px(54,12,'#d8a894',18,24); px(56,14,'#bfe7ff',14,20); px(62,14,'#fff',2,20); px(56,23,'#fff',14,2);
-    px(22,76,'#ffc2dc',36,8); px(24,77,'#ffe0ee',32,6);
+    px(0,0,'#ffeef5',88,90); px(0,90,'#f5d4c3',88,18); px(0,89,'#d8a894',88,1);
+    px(60,14,'#d8a894',20,26); px(62,16,'#bfe7ff',16,22); px(69,16,'#fff',2,22); px(62,26,'#fff',16,2);
+    px(22,94,'#ffc2dc',44,9); px(24,95,'#ffe0ee',40,7);
   } else if (id==='room_fairy') {
-    px(0,0,'#ffe4ef',80,72); px(0,72,'#eec6b4',80,16); px(0,71,'#c9937e',80,1);
-    px(55,14,'#c9937e',18,24); px(57,16,'#ffd2e4',14,20);
-    for(let x=4;x<78;x+=6){ const d=Math.round(Math.sin(x*0.15)*2+4); px(x,d-1,'#a9778b',6,1); px(x+2,d,((tick>>4)%2===(x%2))?'#fff7a8':'#ffd269',2,2); }
-    px(8,12,'#7d5a4f',1,8); px(5,20,'#e58aa9',7,5); px(4,18,'#6bbf7b',9,3); px(3,21,'#4ea35e',2,4); px(11,21,'#4ea35e',2,6);
-    px(20,75,'#ffb3d1',40,9); px(22,76,'#ffd9e8',36,7);
+    px(0,0,'#ffe4ef',88,90); px(0,90,'#eec6b4',88,18); px(0,89,'#c9937e',88,1);
+    px(61,16,'#c9937e',20,26); px(63,18,'#ffd2e4',16,22);
+    for(let x=4;x<84;x+=6){ const d=Math.round(Math.sin(x*0.14)*2+5); px(x,d-1,'#a9778b',6,1); px(x+2,d,((tick>>4)%2===(x%2))?'#fff7a8':'#ffd269',2,2); }
+    px(9,12,'#7d5a4f',1,9); px(6,21,'#e58aa9',7,5); px(5,19,'#6bbf7b',9,3); px(4,22,'#4ea35e',2,5); px(12,22,'#4ea35e',2,6);
+    px(20,93,'#ffb3d1',48,10); px(22,94,'#ffd9e8',44,8);
   } else if (id==='room_vanity') {
-    px(0,0,'#ffdceb',80,72); for(let x=0;x<80;x+=8) px(x,0,'#ffe8f2',4,72);
-    px(0,72,'#f7d8df',80,16); px(0,71,'#d89ab4',80,1);
-    px(54,46,'#fff',22,25); px(58,22,'#fff9d6',14,22); px(60,24,'#e6f5ff',10,18); px(62,27,'#fff',2,8);
-    px(57,43,'#ff77ab',2,3); px(61,44,'#ffd166',2,2); px(7,18,'#fff',12,12); heart(13,23,'#ff6ea9');
-    px(18,75,'#fff',42,9); px(20,76,'#ffd2e5',38,7);
+    px(0,0,'#ffdceb',88,90); for(let x=0;x<88;x+=8) px(x,0,'#ffe8f2',4,90);
+    px(0,90,'#f7d8df',88,18); px(0,89,'#d89ab4',88,1);
+    px(60,60,'#fff',24,29); px(63,28,'#fff9d6',16,26); px(65,30,'#e6f5ff',12,22); px(68,34,'#fff',2,10);
+    px(63,57,'#ff77ab',2,3); px(67,58,'#ffd166',2,2); px(8,20,'#fff',13,13); heart(14,25,'#ff6ea9');
+    px(18,93,'#fff',52,10); px(20,94,'#ffd2e5',48,8);
   } else if (id==='room_royal') {
-    px(0,0,'#f5d4e9',80,72); px(0,72,'#f3d9e6',80,16); px(0,71,'#c988ad',80,1);
-    px(22,6,'#d998bd',36,48); px(24,8,'#3d2459',32,46); px(26,10,'#5a327a',28,30);
-    const st=(tick>>4)%2; px(29,14,st?'#fff7b2':'#ffd269'); px(48,17,!st?'#fff7b2':'#ffd269'); px(35,22,'#fff');
-    px(49,12,'#ffe89c',3,4); px(51,13,'#3d2459',2,2); px(18,6,'#ff9ec8',6,65); px(56,6,'#ff9ec8',6,65);
-    px(16,75,'#ff8fc0',48,10); px(18,76,'#ffe6f2',44,8);
+    px(0,0,'#f5d4e9',88,90); px(0,90,'#f3d9e6',88,18); px(0,89,'#c988ad',88,1);
+    px(24,6,'#d998bd',40,54); px(26,8,'#3d2459',36,52); px(28,10,'#5a327a',32,34);
+    const st=(tick>>4)%2; px(31,14,st?'#fff7b2':'#ffd269'); px(53,18,!st?'#fff7b2':'#ffd269'); px(38,24,'#fff');
+    px(54,12,'#ffe89c',3,4); px(56,13,'#3d2459',2,2); px(19,6,'#ff9ec8',7,83); px(62,6,'#ff9ec8',7,83);
+    px(16,93,'#ff8fc0',56,11); px(18,94,'#ffe6f2',52,9);
   }
+}
+
+function drawCurlyCluster(cx, cy, c1, c2) {
+  px(cx, cy, c1, 4, 3);
+  px(cx+1, cy+1, c2, 2, 2);
 }
 
 function drawAvatar() {
   tick++;
   const bob = Math.sin(tick*0.08)>0.35 ? 1 : 0;
-  const blink = (tick%170)>163;
-  avCtx.clearRect(0,0,80,88);
+  const blink = (tick%175)>168;
+  avCtx.clearRect(0,0,88,108);
   drawRoom(state.equipped.room);
 
+  // Aura
   if (state.equipped.aura==='aura_pink' || state.equipped.aura==='aura_hearts') {
     const ph = Math.floor(tick/12)%4;
-    [[18,22],[61,24],[16,48],[63,46],[23,12],[57,13]].forEach(([sx,sy],i)=>{
+    [[19,24],[68,26],[17,54],[70,52],[25,11],[62,12]].forEach(([sx,sy],i)=>{
       const act = (i+ph)%2===0;
       if (state.equipped.aura==='aura_hearts' && i%2===0) heart(sx,sy+(act?-1:0),'#ff5c9e');
       else { px(sx,sy,act?'#ff70ad':'#fff5fa'); if(act){px(sx-1,sy,'#ffd6e7');px(sx+1,sy,'#ffd6e7');px(sx,sy-1,'#ffd6e7');px(sx,sy+1,'#ffd6e7');} }
     });
   }
 
-  const O='#2b1610', HD='#472a1c', HM='#694029', HH='#b98242', HL='#dfb164', SK='#f6ccb6', SS='#e2ae95', BL='#f28fa8', LP='#d9697b', SV='#e4edf5', SD='#9fb2c4';
-  const hy=bob, ty=bob;
+  const O='#1f0f0a', HD='#392015', HM='#5b3423', HH='#9c6533', HL='#c99352';
+  const SK='#f5c9b3', SS='#dfaa90', BL='#f0859f', FR='#cf7c66', LP='#c95b6c', LG='#f6a8b8';
+  const GLD='#f0c965', SV='#e4edf5', SD='#9fb2c4';
+  const hy = bob, ty = bob;
 
-  // Back curly hair
-  px(25,11+hy,O,30,40); px(22,15+hy,O,36,36); px(20,21+hy,O,40,28); px(21,47+hy,O,13,7); px(46,47+hy,O,13,7);
-  px(26,12+hy,HD,28,38); px(23,16+hy,HD,34,34); px(21,22+hy,HD,38,26); px(22,46+hy,HD,11,7); px(47,46+hy,HD,11,7);
-  [[22,24,HM],[23,25,HH],[22,32,HM],[23,33,HH],[24,34,HL],[22,40,HM],[23,41,HH],[24,48,HH],[25,49,HL],
-   [55,24,HM],[54,25,HH],[56,32,HM],[55,33,HH],[54,34,HL],[55,40,HM],[54,41,HH],[53,48,HH],[52,49,HL]].forEach(([x,y,c])=>px(x,y+hy,c,3,3));
+  // 1. VOLUMINOUS EXTRA-CURLY BACK HAIR (Cascading spiral curls!)
+  px(27,10+hy,O,34,46);
+  px(24,16+hy,O,40,38);
+  px(22,23+hy,O,44,30);
+  // Scalloped outer curly puffs left & right
+  [[20,25],[19,32],[20,39],[21,46],[23,52],[26,56],
+   [63,25],[64,32],[63,39],[62,46],[60,52],[57,56]].forEach(([x,y])=>{
+    px(x,y+hy,O,5,5); px(x+1,y+1+hy,HD,3,3);
+  });
+  px(28,11+hy,HD,32,44); px(25,17+hy,HD,38,36); px(23,24+hy,HD,42,28);
+  // Spiral curl highlights all along the volume
+  [[22,26],[23,33],[22,40],[24,47],[26,52],
+   [61,26],[60,33],[61,40],[59,47],[57,52]].forEach(([x,y])=>drawCurlyCluster(x,y+hy,HM,HH));
+  [[24,29],[25,36],[25,44],[27,50],
+   [59,29],[58,36],[58,44],[56,50]].forEach(([x,y])=>px(x,y+hy,HL,2,2));
 
-  // Legs & shoes
+  // 2. LEGS & TRENDY SHOES (y = 60..94)
   const out = state.equipped.outfit;
   if (out==='outfit_chocolate') {
-    px(32,55,'#252b38',16,6); px(32,61,'#2d3545',7,13); px(41,61,'#2d3545',7,13);
-    px(30,68,'#232936',9,6); px(41,68,'#232936',9,6); px(34,59,'#4c576e',3,9); px(43,59,'#4c576e',3,9);
-    px(30,74,'#4e2c1e',8,4); px(42,74,'#4e2c1e',8,4); px(30,77,'#2d1810',8,1); px(42,77,'#2d1810',8,1);
-  } else if (out==='outfit_pinkset') {
-    px(33,54,'#ffd6e7',14,7); px(33,60,'#ffadd1',14,1); px(34,61,SK,4,11); px(42,61,SK,4,11);
-    px(34,70,'#fff',4,3); px(42,70,'#fff',4,3); px(33,73,'#ff88b9',6,4); px(41,73,'#ff88b9',6,4); px(33,76,'#fff',6,1); px(41,76,'#fff',6,1);
-  } else if (out==='outfit_chic') {
-    px(32,55,'#d96a98',16,5); px(32,60,'#e57ba7',7,14); px(41,60,'#e57ba7',7,14); px(33,74,'#4a2436',6,3); px(41,74,'#4a2436',6,3);
+    // Low/mid-rise dark-wash flare jeans + chunky platform brown boots
+    px(36,60,'#242a37',16,7);
+    px(36,67,'#2c3445',7,14); px(45,67,'#2c3445',7,14);
+    px(34,78,'#262d3d',9,12); px(45,78,'#262d3d',9,12); // flared leg
+    px(33,84,'#222836',10,6); px(45,84,'#222836',10,6);
+    // Faded thigh wash
+    px(38,65,'#4b566e',3,14); px(47,65,'#4b566e',3,14);
+    px(36,80,'#3e485c',4,8); px(47,80,'#3e485c',4,8);
+    // Platform brown boots
+    px(34,90,'#462519',9,4); px(45,90,'#462519',9,4);
+    px(34,93,'#24120c',9,2); px(45,93,'#24120c',9,2);
+  } else if (out==='outfit_pilates') {
+    // Flared baby-pink yoga leggings + cozy socks & white sneakers
+    px(36,60,'#f79ec2',16,7);
+    px(36,67,'#faafd0',7,15); px(45,67,'#faafd0',7,15);
+    px(34,82,'#f79ec2',9,8); px(45,82,'#f79ec2',9,8);
+    px(35,90,'#ffffff',8,4); px(45,90,'#ffffff',8,4);
+    px(35,93,'#f5c2d7',8,1); px(45,93,'#f5c2d7',8,1);
+  } else if (out==='outfit_coquette') {
+    // Pleated cream/pink mini skirt + legs + slouch socks + loafers
+    px(35,59,'#fff5f8',18,9); px(34,62,'#ffe3ee',20,7);
+    px(38,62,'#f2c4d6',1,7); px(43,62,'#f2c4d6',1,7); px(48,62,'#f2c4d6',1,7);
+    px(37,69,SK,5,15); px(46,69,SK,5,15);
+    px(37,83,'#ffffff',5,7); px(46,83,'#ffffff',5,7); // slouch socks
+    px(36,90,'#3b202b',7,4); px(45,90,'#3b202b',7,4); // Mary Janes
+    px(36,93,'#211017',7,1); px(45,93,'#211017',7,1);
+  } else if (out==='outfit_clean') {
+    // Wide-leg tailored cream/espresso trousers + sleek sneakers
+    px(35,60,'#d9c5b8',18,7);
+    px(34,67,'#e6d5ca',9,23); px(45,67,'#e6d5ca',9,23);
+    px(37,69,'#cbb5a7',1,20); px(49,69,'#cbb5a7',1,20);
+    px(35,90,'#ffffff',8,4); px(45,90,'#ffffff',8,4);
   } else if (out==='outfit_princess') {
-    px(30,54,'#ffb6d5',20,6); px(27,60,'#ffc8e0',26,8); px(25,68,'#ffd9ea',30,7); px(25,74,'#ff99c6',30,1);
-    px(34,58,'#fff',1,14); px(45,58,'#fff',1,14); px(33,75,'#ff6ea9',5,2); px(42,75,'#ff6ea9',5,2);
+    // Satin mini/midi flared party dress + pink heels
+    px(34,59,'#ffb5d5',20,7); px(31,66,'#ffc7e0',26,8); px(29,74,'#ffd8ea',30,7);
+    px(29,80,'#ff94c3',30,1); px(38,63,'#fff',1,16); px(49,63,'#fff',1,16);
+    px(37,81,SK,5,9); px(46,81,SK,5,9);
+    px(36,90,'#ff6ea9',6,4); px(46,90,'#ff6ea9',6,4);
   } else {
-    px(32,55,'#7289a8',16,5); px(32,60,'#7d95b5',7,13); px(41,60,'#7d95b5',7,13); px(34,60,'#9cb2cf',3,10); px(43,60,'#9cb2cf',3,10);
-    px(32,73,'#ff8ebb',7,4); px(41,73,'#ff8ebb',7,4); px(32,76,'#fff',7,1); px(41,76,'#fff',7,1);
+    // Starter outfit_striped: Baggy wide-leg light-wash jeans + chunky white/pink sneakers
+    px(35,60,'#7b94b8',18,7);
+    px(34,67,'#86a0c4',9,23); px(45,67,'#86a0c4',9,23);
+    px(36,68,'#a8bfe0',4,19); px(47,68,'#a8bfe0',4,19);
+    px(34,90,'#ffffff',9,4); px(45,90,'#ffffff',9,4);
+    px(35,91,'#ff94c2',7,1); px(46,91,'#ff94c2',7,1);
   }
 
-  // Torso
-  px(38,37+ty,SS,4,3); px(38,39+ty,SK,4,2);
+  // 3. TORSO, WAIST, ARMS & TRENDY TOPS (y = 39..60)
+  px(42,37+ty,SS,4,3); px(42,39+ty,SK,4,2);
+
   if (out==='outfit_chocolate') {
-    px(32,41+ty,'#3f2318',16,14); px(33,42+ty,'#573324',14,11); px(30,41+ty,SK,3,3); px(46,40+ty,SK,4,3);
-    px(28,43+ty,'#4a2a1d',4,12); px(48,43+ty,'#4a2a1d',4,12); px(28,55+ty,SK,3,3); px(49,55+ty,SK,3,3);
-    px(32,54+ty,'#381e14',16,2); px(39,54+ty,'#f5c756',2,2);
-    px(24,56+ty,'#381d13',6,8); px(25,57+ty,'#5c3424',4,6); px(26,54+ty,'#381d13',2,2); px(26,60+ty,'#f5c756',2,2);
-  } else if (out==='outfit_pinkset') {
-    px(32,41+ty,'#ff7cb3',16,14); px(33,42+ty,'#ff99c5',14,12); px(38,44+ty,'#fff',1,4); px(41,44+ty,'#fff',1,4);
-    px(28,42+ty,'#ff85b8',4,12); px(48,42+ty,'#ff85b8',4,12); px(28,54+ty,SK,3,3); px(49,54+ty,SK,3,3); heart(40,48+ty,'#fff');
-  } else if (out==='outfit_chic') {
-    px(33,41+ty,'#fff7f2',14,14); px(32,41+ty,'#e86f9f',4,14); px(44,41+ty,'#e86f9f',4,14);
-    px(28,42+ty,'#e86f9f',4,12); px(48,42+ty,'#e86f9f',4,12); px(28,54+ty,SK,3,3); px(49,54+ty,SK,3,3);
+    // Asymmetrical off-shoulder brown ribbed knit sweater + black strap + hint of waist + belt + brown shoulder bag!
+    px(36,42+ty,'#3d2117',16,15);
+    px(37,43+ty,'#543022',14,12);
+    // Ribbed knit texture
+    for(let x=38;x<50;x+=3) px(x,44+ty,'#381d13',1,10);
+    // Asymmetrical bare shoulder on right + dark bra strap
+    px(48,40+ty,SK,5,4); px(49,40+ty,'#1e1416',1,3);
+    px(34,42+ty,SK,3,2);
+    // Asymmetrical cropped hem showing hint of midriff + belt!
+    px(43,55+ty,SK,9,4); px(36,55+ty,'#3d2117',7,3);
+    px(35,58+ty,'#331a11',18,2); px(43,58+ty,GLD,2,2); // belt & buckle
+    // Long cozy sleeves + hands
+    px(31,44+ty,'#45261a',5,15); px(52,44+ty,'#45261a',5,15);
+    px(31,59+ty,SK,4,3); px(53,59+ty,SK,4,3);
+    // Brown buckle handbag with heart charm!
+    px(54,60+ty,'#2e160e',2,5); // strap
+    px(51,65+ty,'#2e160e',9,9); px(52,66+ty,'#522d1f',7,7);
+    px(53,68+ty,GLD,1,2); px(57,68+ty,GLD,1,2); px(55,70+ty,GLD,2,2);
+  } else if (out==='outfit_pilates') {
+    // Trendy wrap pilates crop top
+    px(36,42+ty,'#ff8ebb',16,14); px(37,43+ty,'#ffadd0',14,11);
+    px(42,42+ty,SK,4,3); px(38,56+ty,SK,12,4); // midriff
+    px(32,42+ty,'#ff8ebb',4,16); px(52,42+ty,'#ff8ebb',4,16);
+    px(32,58+ty,SK,3,3); px(53,58+ty,SK,3,3);
+  } else if (out==='outfit_coquette') {
+    // Cropped pink knit cardigan with bows
+    px(36,42+ty,'#ff9ec8',16,16); px(38,43+ty,'#ffdceb',12,13);
+    px(43,46+ty,'#ff5c9e',2,1); px(43,51+ty,'#ff5c9e',2,1); // tiny bows
+    px(32,42+ty,'#ff9ec8',4,15); px(52,42+ty,'#ff9ec8',4,15);
+    px(32,57+ty,SK,3,3); px(53,57+ty,SK,3,3);
+    // Mini pink shoulder bag
+    px(53,58+ty,'#ff5c9e',7,7); px(54,59+ty,'#ffc2dc',5,5);
+  } else if (out==='outfit_clean') {
+    // White tank + cream oversized blazer
+    px(37,42+ty,'#ffffff',14,18);
+    px(35,41+ty,'#e8d9cf',5,21); px(48,41+ty,'#e8d9cf',5,21);
+    px(31,42+ty,'#e8d9cf',4,15); px(53,42+ty,'#e8d9cf',4,15);
+    px(31,57+ty,SK,3,3); px(54,57+ty,SK,3,3);
+    // Chic tote bag
+    px(26,60+ty,'#8c5f45',7,10); px(27,61+ty,'#a67558',5,8); px(28,57+ty,'#8c5f45',3,3);
   } else if (out==='outfit_princess') {
-    px(33,42+ty,'#ff8fc0',14,13); px(35,43+ty,'#ffd6e7',10,10); px(28,41+ty,'#ffc2dc',5,6); px(47,41+ty,'#ffc2dc',5,6);
-    px(29,47+ty,SK,3,7); px(48,47+ty,SK,3,7);
+    px(36,43+ty,'#ff8fc0',16,16); px(39,44+ty,'#ffd6e7',10,12);
+    px(31,42+ty,'#ffc2dc',5,7); px(52,42+ty,'#ffc2dc',5,7);
+    px(32,49+ty,SK,3,9); px(53,49+ty,SK,3,9);
   } else {
-    px(32,42+ty,'#e9edf2',16,13); px(32,44+ty,'#b6bfc9',16,2); px(32,48+ty,'#b6bfc9',16,2); px(32,52+ty,'#b6bfc9',16,2);
-    px(31,40+ty,SK,18,2); px(29,41+ty,SK,3,3); px(48,41+ty,SK,3,3);
-    px(28,43+ty,'#d6dce3',4,11); px(48,43+ty,'#d6dce3',4,11); px(28,46+ty,'#b6bfc9',4,2); px(48,46+ty,'#b6bfc9',4,2);
-    px(28,50+ty,'#b6bfc9',4,2); px(48,50+ty,'#b6bfc9',4,2); px(28,54+ty,SK,3,3); px(49,54+ty,SK,3,3);
+    // Starter: Off-shoulder grey-white striped top
+    px(35,42+ty,'#e9edf2',18,17);
+    px(35,45+ty,'#b4bec9',18,2); px(35,49+ty,'#b4bec9',18,2); px(35,53+ty,'#b4bec9',18,2);
+    px(34,40+ty,SK,20,2); px(32,41+ty,SK,3,3); px(53,41+ty,SK,3,3);
+    px(31,43+ty,'#dce2e8',4,14); px(53,43+ty,'#dce2e8',4,14);
+    px(31,47+ty,'#b4bec9',4,2); px(53,47+ty,'#b4bec9',4,2);
+    px(31,51+ty,'#b4bec9',4,2); px(53,51+ty,'#b4bec9',4,2);
+    px(31,57+ty,SK,3,3); px(54,57+ty,SK,3,3);
   }
-  px(37,40+ty,SV,6,1); px(38,41+ty,SD,4,1); px(39,43+ty,SV,2,2);
 
-  // Head & Face
-  px(29,16+hy,O,22,21); px(31,36+hy,O,18,2); px(30,17+hy,SK,20,19); px(32,35+hy,SK,16,2); px(30,17+hy,SS,20,2);
-  px(28,27+hy,SV,1,3); px(29,29+hy,SD,1,1); px(51,27+hy,SV,1,3); px(50,29+hy,SD,1,1);
-  px(32,22+hy,HD,4,1); px(44,22+hy,HD,4,1);
-  if (blink) { px(32,26+hy,O,5,1); px(43,26+hy,O,5,1); }
+  // Layered Necklaces (Gold/Silver mix like photo)
+  const nc = out==='outfit_chocolate' ? GLD : SV;
+  px(40,40+ty,nc,8,1); px(41,42+ty,nc,6,1); px(43,44+ty,nc,2,2);
+
+  // 4. HEAD & EXPRESSIVE DOLL FACE (Tapered cute chin!)
+  px(34,15+hy,O,20,20); px(36,34+hy,O,16,3); px(38,36+hy,O,12,2);
+  px(35,16+hy,SK,18,18); px(37,33+hy,SK,14,3); px(39,35+hy,SK,10,2);
+  px(35,16+hy,SS,18,2);
+
+  // Earrings
+  const ec = out==='outfit_chocolate' ? GLD : SV;
+  px(33,27+hy,ec,1,3); px(34,29+hy,SD,1,1); px(54,27+hy,ec,1,3); px(53,29+hy,SD,1,1);
+
+  // Brows
+  px(36,22+hy,HD,5,1); px(47,22+hy,HD,5,1);
+
+  // Expressive Almond Eyes with winged lashes!
+  if (blink) { px(36,26+hy,O,5,1); px(47,26+hy,O,5,1); }
   else {
-    px(32,24+hy,O,5,1); px(32,25+hy,'#fff',5,4); px(33,25+hy,'#4f2918',3,4); px(34,26+hy,'#754128',2,2); px(33,25+hy,'#fff',1,1);
-    px(43,24+hy,O,5,1); px(43,25+hy,'#fff',5,4); px(44,25+hy,'#4f2918',3,4); px(44,26+hy,'#754128',2,2); px(44,25+hy,'#fff',1,1);
+    px(35,24+hy,O,6,1); px(35,25+hy,O,1,1); // lash wing
+    px(36,25+hy,'#fff',5,4); px(37,25+hy,'#4a2513',3,4); px(38,26+hy,'#753f24',2,2); px(37,25+hy,'#fff',1,1);
+    px(47,24+hy,O,6,1); px(52,25+hy,O,1,1);
+    px(47,25+hy,'#fff',5,4); px(48,25+hy,'#4a2513',3,4); px(48,26+hy,'#753f24',2,2); px(48,25+hy,'#fff',1,1);
   }
-  px(30,29+hy,BL,3,2); px(47,29+hy,BL,3,2); px(39,30+hy,SS,2,1); px(38,33+hy,LP,4,1); px(39,34+hy,'#f295a5',2,1);
+  // Blush, Freckles & Glossy Lips
+  px(35,29+hy,BL,3,2); px(50,29+hy,BL,3,2);
+  px(37,29+hy,FR); px(40,30+hy,FR); px(47,30+hy,FR); px(50,29+hy,FR);
+  px(43,30+hy,SS,2,1);
+  px(42,33+hy,LP,4,1); px(43,34+hy,LG,2,1);
 
-  // Front Curly Hair
-  px(28,12+hy,O,24,5); px(29,13+hy,HD,22,5); px(32,13+hy,HM,6,3); px(42,13+hy,HM,7,3); px(39,13+hy,SK,1,3);
-  px(26,15+hy,HD,5,18); px(49,15+hy,HD,5,18);
-  px(29,17+hy,HM,3,4); px(28,22+hy,HH,2,5); px(27,28+hy,HL,2,4); px(26,34+hy,HH,3,5);
-  px(48,17+hy,HM,3,4); px(50,22+hy,HH,2,5); px(51,28+hy,HL,2,4); px(51,34+hy,HH,3,5);
+  // 5. FRONT CURLY HAIR & SPIRAL FRAMING CURLS
+  px(31,10+hy,O,26,6); px(32,11+hy,HD,24,6);
+  px(35,11+hy,HM,7,3); px(46,11+hy,HM,7,3); px(43,11+hy,SK,2,4); // middle part!
+  // Framing spiral curls down cheeks & chest
+  [[30,15],[29,21],[28,28],[29,35],[30,42],[31,48],
+   [53,15],[54,21],[55,28],[54,35],[53,42],[52,48]].forEach(([x,y])=>{
+    px(x,y+hy,HD,5,6); drawCurlyCluster(x+1,y+1+hy,HM,HH);
+  });
+  px(32,16+hy,HL,2,3); px(54,16+hy,HL,2,3);
+  px(29,25+hy,HL,2,3); px(57,25+hy,HL,2,3);
+  px(30,39+hy,HL,2,3); px(56,39+hy,HL,2,3);
 
-  // Headwear
+  // 6. HEADWEAR
   const hd = state.equipped.head;
-  if (hd==='head_clips') { px(28,17+hy,'#ff77b0',3,2); px(29,16+hy,'#ffe680'); px(49,17+hy,'#ff77b0',3,2); px(50,16+hy,'#ffe680'); }
-  else if (hd==='head_bow') { px(45,10+hy,'#ff5c9e',8,5); px(47,11+hy,'#ff9ec8',4,3); px(48,12+hy,'#ffe0ee',2,1); }
+  if (hd==='head_clips') { px(32,17+hy,'#ff77b0',3,2); px(33,16+hy,GLD); px(53,17+hy,'#ff77b0',3,2); px(54,16+hy,GLD); }
+  else if (hd==='head_bow') { px(49,8+hy,'#ff5c9e',9,5); px(51,9+hy,'#ff9ec8',5,3); px(53,10+hy,'#ffe0ee',2,1); }
   else if (hd==='head_headphones') {
-    px(27,10+hy,'#ff88bb',26,3); px(29,9+hy,'#ffb8d7',22,2);
-    px(25,22+hy,'#ff6ea9',4,9); px(26,23+hy,'#ffe0ee',2,7); px(51,22+hy,'#ff6ea9',4,9); px(52,23+hy,'#ffe0ee',2,7);
+    px(30,9+hy,'#ff88bb',28,3); px(32,8+hy,'#ffb8d7',24,2);
+    px(28,22+hy,'#ff6ea9',4,9); px(29,23+hy,'#ffe0ee',2,7); px(56,22+hy,'#ff6ea9',4,9); px(57,23+hy,'#ffe0ee',2,7);
   } else if (hd==='head_tiara') {
-    px(33,9+hy,'#f7c948',14,3); px(34,7+hy,'#ffe27a',2,3); px(39,6+hy,'#ffe27a',2,4); px(44,7+hy,'#ffe27a',2,3); px(39,9+hy,'#ff5c9e',2,2);
+    px(37,8+hy,GLD,14,3); px(38,6+hy,'#ffe27a',2,3); px(43,5+hy,'#ffe27a',2,4); px(48,6+hy,'#ffe27a',2,3); px(43,8+hy,'#ff5c9e',2,2);
   }
 
-  // Pet
-  const hop = Math.floor(tick/18)%2;
-  if (state.equipped.pet==='pet_bunny') {
-    const py=65-hop; px(10,py,'#fff',2,5); px(14,py,'#fff',2,5); px(11,py+1,'#ffb3d1',1,3);
-    px(9,py+5,'#fff',8,7); px(10,py+7,'#4a2436'); px(14,py+7,'#4a2436'); px(12,py+8,'#ff7eb6'); px(8,py+10,'#f5e6ed',2,2);
-  } else if (state.equipped.pet==='pet_kitty') {
-    const py=66-hop; px(9,py+1,'#ffe6f0',2,3); px(15,py+1,'#ffe6f0',2,3); px(9,py+3,'#fff5f9',8,8);
-    px(10,py+5,'#4a2436'); px(15,py+5,'#4a2436'); px(12,py+6,'#ff7eb6',2,1); px(11,py+8,'#ff5c9e',4,1); px(17,py+7+hop,'#ffd6e7',2,3);
+  // 7. PETS (DOGS + BUNNY + KITTY!)
+  const pet = state.equipped.pet, hop = Math.floor(tick/18)%2, wag = Math.floor(tick/10)%2;
+  if (pet==='pet_poodle') {
+    const py=80-hop;
+    // Curly apricot/caramel poodle puppy!
+    px(10,py+2,'#c98349',10,9); px(8,py+3,'#b36e37',3,6); px(19,py+3,'#b36e37',3,6); // fluffy ears
+    px(11,py,'#df9b5f',8,4); // curly top puff
+    px(12,py+4,'#2b1610'); px(17,py+4,'#2b1610'); px(14,py+6,'#2b1610',2,1);
+    px(11,py+9,'#ff5c9e',8,1); // pink collar
+    px(11,py+10,'#df9b5f',8,5); px(8,py+11+wag,'#df9b5f',3,3); // puff tail
+  } else if (pet==='pet_corgi') {
+    const py=81-hop;
+    // Cute golden & white Corgi!
+    px(9,py,'#e58f42',3,4); px(18,py,'#e58f42',3,4); // perky ears
+    px(10,py+1,'#ffc2d1',1,2); px(19,py+1,'#ffc2d1',1,2);
+    px(10,py+3,'#f09b4d',10,7); px(13,py+5,'#fff',4,5); // white snout/blaze
+    px(12,py+5,'#2b1610'); px(17,py+5,'#2b1610'); px(14,py+7,'#2b1610',2,1);
+    px(10,py+10,'#f09b4d',10,4); px(12,py+10,'#fff',6,4); // white chest
+    px(8,py+10+wag,'#f09b4d',2,2); // stubby wagging tail
+  } else if (pet==='pet_maltese') {
+    const py=81-hop;
+    // Fluffy white Maltese puppy with pink top-knot bow!
+    px(10,py+2,'#ffffff',10,9); px(8,py+4,'#f0e6ec',3,5); px(19,py+4,'#f0e6ec',3,5);
+    px(13,py,'#ff5c9e',4,2); // pink bow!
+    px(12,py+5,'#2b1610'); px(17,py+5,'#2b1610'); px(14,py+7,'#2b1610',2,1);
+    px(11,py+10,'#ffffff',8,4); px(8,py+10+wag,'#ffffff',3,2);
+  } else if (pet==='pet_bunny') {
+    const py=79-hop;
+    px(11,py,'#fff',2,6); px(16,py,'#fff',2,6); px(12,py+1,'#ffb3d1',1,4);
+    px(10,py+6,'#fff',9,9); px(12,py+8,'#4a2436'); px(16,py+8,'#4a2436'); px(14,py+9,'#ff7eb6'); px(8,py+12,'#f5e6ed',2,2);
+  } else if (pet==='pet_kitty') {
+    const py=81-hop;
+    px(10,py+1,'#ffe6f0',2,3); px(17,py+1,'#ffe6f0',2,3); px(10,py+3,'#fff5f9',9,10);
+    px(12,py+6,'#4a2436'); px(16,py+6,'#4a2436'); px(14,py+7,'#ff7eb6',2,1); px(12,py+9,'#ff5c9e',5,1); px(19,py+9+wag,'#ffd6e7',2,3);
   }
 
   particles = particles.filter(p=>p.life>0);
@@ -678,7 +803,6 @@ function drawAvatar() {
   requestAnimationFrame(drawAvatar);
 }
 
-// Actions
 function doneCount() { return state.tasks.filter(t=>t.completed).length; }
 function toggleTask(id) {
   checkNewDay();
